@@ -25,3 +25,8 @@
 *.tif binary
 *.tiff binary
 *.zip binary
+*.wav binary
+*.flac binary
+*.mp3 binary
+*.ogg binary
+*.mid binary
