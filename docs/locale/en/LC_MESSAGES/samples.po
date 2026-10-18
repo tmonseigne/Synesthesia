@@ -1,0 +1,402 @@
+# English translations for Synesthesia.
+# Copyright (C) 2026 Thibaut Monseigne
+# This file is distributed under the same license as the Synesthesia project.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: PROJECT VERSION\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-12-03 15:13+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../samples.rst:2
+msgid "Échantillons audio"
+msgstr "Audio samples"
+
+#: ../../samples.rst:4
+msgid "Ce catalogue rassemble les extraits destinés aux démonstrations, au configurateur et aux protocoles d’évaluation. ``samples/`` contient les MP3 de **Coin of the Realm** et de **Midnight Serving Suggestion**, ainsi que cinq MIDI dans ``samples/midi/``. Les passages indiqués ci-dessous sont les fenêtres de travail proposées dans les éditions MIDI ; Grieg est déjà limité aux quatre premières mesures du thème, sans accompagnement ni appoggiatures."
+msgstr "This catalog brings together excerpts for demonstrations, the configurator and evaluation protocols. ``samples/`` contains the MP3 files for **Coin of the Realm** and **Midnight Serving Suggestion**, along with five MIDI files in ``samples/midi/``. The passages listed below are the proposed working excerpts from the MIDI editions; the Grieg file is already limited to the first four measures of the theme, without accompaniment or grace notes."
+
+#: ../../samples.rst:9
+msgid "Catalogue"
+msgstr "Catalog"
+
+#: ../../samples.rst:11
+msgid "Les caractères émotionnels ci-dessous sont des **hypothèses d’écoute**, à réévaluer pour chaque instrumentation et interprétation, pas des annotations validées. Lorsqu’une annotation publiée est disponible pour le passage retenu, elle doit être référencée à la place de cette hypothèse."
+msgstr "The emotional qualities below are **listening hypotheses** to reassess for each instrumentation and performance, not validated annotations. When a published annotation is available for the selected passage, cite it instead of the hypothesis."
+
+#: ../../samples.rst:14
+msgid "Extraits et usages envisagés"
+msgstr "Excerpts and intended uses"
+
+#: ../../samples.rst:18
+msgid "Extrait et passage"
+msgstr "Excerpt and passage"
+
+#: ../../samples.rst:19
+msgid "Intérêt"
+msgstr "Purpose"
+
+#: ../../samples.rst:20
+msgid "Organisation musicale"
+msgstr "Musical structure"
+
+#: ../../samples.rst:21
+msgid "Caractère émotionnel envisagé"
+msgstr "Proposed emotional character"
+
+#: ../../samples.rst:22
+msgid "`Coin of the Realm <https://ccmixter.org/files/Mr_Yesterday/62543>`_ — Mr_Yesterday (D A Ayer), 30–50 s."
+msgstr ""
+
+#: ../../samples.rst:23
+msgid "Évaluer la séparation en deux sorties, voix et accompagnement, avec les deux guitares réunies dans la référence instrumentale."
+msgstr "Evaluate separation into two outputs, vocals and accompaniment, using both guitars together as the instrumental reference."
+
+#: ../../samples.rst:24
+msgid "Voix traitée et deux parties de guitare issues du MIDI ; mélange et pistes séparées disponibles."
+msgstr "Processed vocals and two MIDI-derived guitar parts; both the mix and separate tracks are available."
+
+#: ../../samples.rst:25 ../../samples.rst:29
+msgid "À recueillir auprès des auditeurs."
+msgstr "To be collected from listeners."
+
+#: ../../samples.rst:26
+msgid "`Midnight Serving Suggestion <https://ccmixter.org/files/Mr_Yesterday/65869>`_ — Mr_Yesterday (D A Ayer), 106–126 s."
+msgstr ""
+
+#: ../../samples.rst:27
+msgid "Évaluer la séparation voix et accompagnement sur un arrangement plus dense, avec des pistes isolées pour les futurs essais par instrument."
+msgstr "Evaluate vocal and accompaniment separation on a denser arrangement, with isolated tracks for future instrument-level tests."
+
+#: ../../samples.rst:28
+msgid "Voix, basse, batterie, piano et saxophone alto ; mélange stéréo et pistes séparées disponibles."
+msgstr "Vocals, bass, drums, piano and alto saxophone. The stereo mix and individual tracks are available."
+
+#: ../../samples.rst:30
+msgid "`Gymnopédie nº 1 <https://imslp.org/wiki/3_Gymnop%C3%A9dies_(Satie,_Erik)>`_ — Satie, première phrase mélodique complète après l’introduction."
+msgstr "`Gymnopédie nº 1 <https://imslp.org/wiki/3_Gymnop%C3%A9dies_(Satie,_Erik)>`_ — Satie, the first complete melodic phrase after the introduction."
+
+#: ../../samples.rst:31
+msgid "Comparer attaque, tenue et extinction des sons ; proposer un passage aéré dans le configurateur."
+msgstr "Compare sound onset, sustain and decay; offer a sparse passage in the configurator."
+
+#: ../../samples.rst:32
+msgid "Mélodie accompagnée ; notes tenues et accords espacés."
+msgstr "Accompanied melody; sustained notes and widely spaced chords."
+
+#: ../../samples.rst:33
+msgid "Calme, mélancolie."
+msgstr "Calm, melancholy."
+
+#: ../../samples.rst:34
+msgid "`Au matin <https://imslp.org/wiki/Peer_Gynt_Suite_No.1,_Op.46_(Grieg,_Edvard)>`_ — Grieg, thème d’ouverture."
+msgstr "`Au matin <https://imslp.org/wiki/Peer_Gynt_Suite_No.1,_Op.46_(Grieg,_Edvard)>`_ — Grieg, opening theme."
+
+#: ../../samples.rst:35
+msgid "Faire passer une même phrase entre flûte, hautbois, violon et piano pour comparer les rendus."
+msgstr "Pass the same phrase between flute, oboe, violin and piano to compare the renderings."
+
+#: ../../samples.rst:36
+msgid "Ligne mélodique chantante, isolable de l’accompagnement."
+msgstr "Lyrical melodic line that can be isolated from the accompaniment."
+
+#: ../../samples.rst:37
+msgid "Sérénité, douceur."
+msgstr "Serenity, gentleness."
+
+#: ../../samples.rst:38
+msgid "`Canon en ré <https://imslp.org/wiki/Canon_and_Gigue_in_D_major,_P.37_(Pachelbel,_Johann)>`_ — Pachelbel, boucle de basse et premières entrées des voix."
+msgstr "`Canon en ré <https://imslp.org/wiki/Canon_and_Gigue_in_D_major,_P.37_(Pachelbel,_Johann)>`_ — Pachelbel, bass loop and the first voice entries."
+
+#: ../../samples.rst:39
+msgid "Ajouter progressivement les parties ; étudier leur séparation et la combinaison des formes visuelles."
+msgstr "Add parts gradually; study their separation and the combination of visual forms."
+
+#: ../../samples.rst:40
+msgid "Basse répétée et entrées décalées de lignes mélodiques en contrepoint."
+msgstr "Repeated bass line and staggered entries of contrapuntal melodic lines."
+
+#: ../../samples.rst:41
+msgid "Apaisement, solennité."
+msgstr "Calm, solemnity."
+
+#: ../../samples.rst:42
+msgid "`Prélude en do majeur, BWV 846 <https://imslp.org/wiki/Prelude_and_Fugue_in_C_major,_BWV_846_(Bach,_Johann)>`_ — Bach, huit premières mesures du prélude."
+msgstr "`Prélude en do majeur, BWV 846 <https://imslp.org/wiki/Prelude_and_Fugue_in_C_major,_BWV_846_(Bach,_Johann)>`_ — Bach, the first eight measures of the prelude."
+
+#: ../../samples.rst:43
+msgid "Comparer piano, harpe, guitare et cordes pincées sur le même motif ; suivre les changements d’accords."
+msgstr "Compare piano, harp, guitar and plucked strings on the same motif; follow chord changes."
+
+#: ../../samples.rst:44
+msgid "Arpèges réguliers et harmonie évolutive."
+msgstr "Regular arpeggios and evolving harmony."
+
+#: ../../samples.rst:45
+msgid "Contemplation, calme."
+msgstr "Contemplation, calm."
+
+#: ../../samples.rst:46
+msgid "`The Entertainer <https://imslp.org/wiki/The_Entertainer_(Joplin,_Scott)>`_ — Joplin, première phrase du thème principal."
+msgstr "`The Entertainer <https://imslp.org/wiki/The_Entertainer_(Joplin,_Scott)>`_ — Joplin, the first phrase of the main theme."
+
+#: ../../samples.rst:47
+msgid "Comparer les attaques et la restitution des accents ; compléter les passages plus contemplatifs."
+msgstr "Compare onsets and the rendering of accents; complement the more contemplative passages."
+
+#: ../../samples.rst:48
+msgid "Mélodie syncopée et accompagnement régulier."
+msgstr "Syncopated melody and steady accompaniment."
+
+#: ../../samples.rst:49
+msgid "Enjouement, dynamisme."
+msgstr "Playfulness, energy."
+
+#: ../../samples.rst:52
+msgid "Annotations émotionnelles"
+msgstr "Emotion annotations"
+
+#: ../../samples.rst:54
+msgid "Des corpus proposent déjà des évaluations émotionnelles : `EMMA <https://doi.org/10.3758/s13428-024-02336-0>`_ référence des extraits évocateurs d’émotions ; `Soundtracks <https://github.com/tuomaseerola/soundtracks/>`_ fournit des jugements sur des extraits de musique de film ; `EMOPIA <https://annahung31.github.io/EMOPIA/>`_ associe audio, MIDI et annotations de valence–activation pour des extraits de piano pop. Ces ressources constituent des pistes de sélection, sans présumer que les cinq œuvres proposées y figurent ni que leurs fichiers sont redistribuables dans ce dépôt. Pour chaque annotation retenue, relever la source, le passage exact, l’interprétation évaluée, l’échelle et les résultats disponibles, notamment leur dispersion. Une annotation de l’enregistrement d’origine sert de référence pour comparer les variantes synthétisées ; sa validité après changement d’instrument reste à évaluer."
+msgstr "Existing datasets provide emotion ratings: `EMMA <https://doi.org/10.3758/s13428-024-02336-0>`_ catalogs emotion-evoking excerpts; `Soundtracks <https://github.com/tuomaseerola/soundtracks/>`_ provides ratings for film-music excerpts; `EMOPIA <https://annahung31.github.io/EMOPIA/>`_ pairs audio, MIDI and valence–arousal annotations for pop-piano excerpts. These resources are possible sources for selecting examples; they do not establish that the five proposed works appear in them or that their files may be redistributed in this repository. For each annotation used, record its source, exact passage, rated performance, scale and available results, including their variability. An annotation of the original recording provides a reference for comparing synthesized variants; whether it remains valid after an instrument change must be evaluated."
+
+#: ../../samples.rst:59
+msgid "L’émotion n’est pas définie par le seul tempo ou le registre : la mélodie, les relations harmoniques, le phrasé, le timbre et le contexte d’écoute doivent aussi être considérés. Les catégories décrivent donc le profil émotionnel évalué d’un passage, sans le réduire aux paramètres du synthétiseur."
+msgstr "Emotion is not determined by tempo or register alone: melody, harmonic relationships, phrasing, timbre and listening context must also be considered. The categories therefore describe a passage's rated emotional profile without reducing it to synthesizer settings."
+
+#: ../../samples.rst:63
+msgid "Catégories à renseigner"
+msgstr "Categories to document"
+
+#: ../../samples.rst:65
+msgid "Ces axes servent à choisir des exemples complémentaires et à décrire les variantes produites ; ils ne constituent pas un classificateur automatique."
+msgstr "These dimensions help select complementary examples and describe the variants produced; they do not constitute an automatic classifier."
+
+#: ../../samples.rst:67
+msgid "Description des stimuli et évaluations d’écoute"
+msgstr "Description of stimuli and listening evaluations"
+
+#: ../../samples.rst:71 ../../samples.rst:115
+msgid "Axe"
+msgstr "Dimension"
+
+#: ../../samples.rst:72
+msgid "Informations utiles"
+msgstr "Useful information"
+
+#: ../../samples.rst:73
+msgid "Recueil"
+msgstr "Data collection"
+
+#: ../../samples.rst:74
+msgid "Émotion"
+msgstr "Emotion"
+
+#: ../../samples.rst:75
+msgid "Valence (désagréable–agréable), activation (faible–forte) et qualificatifs libres ou proposés : calme, mélancolie, tension, joie, etc."
+msgstr "Valence (unpleasant–pleasant), arousal (low–high) and free-text or suggested descriptors: calm, melancholy, tension, joy, etc."
+
+#: ../../samples.rst:76
+msgid "Jugements par auditeur et par rendu ; séparer émotion perçue, émotion ressentie et préférence."
+msgstr "Ratings from each listener for each rendering; distinguish perceived emotion, felt emotion and preference."
+
+#: ../../samples.rst:77
+msgid "Texture et sources"
+msgstr "Texture and sources"
+
+#: ../../samples.rst:78
+msgid "Ligne seule, mélodie accompagnée ou contrepoint ; nombre de parties, densité et chevauchements ; familles instrumentales."
+msgstr "Solo line, accompanied melody or counterpoint; number of parts, density and overlap; instrument families."
+
+#: ../../samples.rst:79
+msgid "Partition et configuration du rendu."
+msgstr "Score and rendering configuration."
+
+#: ../../samples.rst:80
+msgid "Structure rythmique"
+msgstr "Rhythmic structure"
+
+#: ../../samples.rst:81
+msgid "Régularité, métrique, syncopes, accents et silences."
+msgstr "Regularity, meter, syncopation, accents and silences."
+
+#: ../../samples.rst:82
+msgid "Partition ; un changement de tempo ne remplace pas ces différences de structure."
+msgstr "Score; a tempo change does not replace these structural differences."
+
+#: ../../samples.rst:83
+msgid "Complexité mélodique"
+msgstr "Melodic complexity"
+
+#: ../../samples.rst:84
+msgid "Répétitions, diversité des notes, transitions prévisibles ou surprenantes et contour mélodique."
+msgstr "Repetitions, note variety, predictable or surprising transitions and melodic contour."
+
+#: ../../samples.rst:85
+msgid "Partition et jugement perceptif ; ne pas assimiler la complexité au seul nombre de notes ou à une entropie universelle."
+msgstr "Score and perceptual rating; do not equate complexity with note count alone or with a universal entropy measure."
+
+#: ../../samples.rst:86
+msgid "Genre et évocation"
+msgstr "Genre and evocation"
+
+#: ../../samples.rst:87
+msgid "Style musical, caractère narratif et images ou mouvements évoqués par l’extrait."
+msgstr "Musical style, narrative character and images or movements evoked by the excerpt."
+
+#: ../../samples.rst:88
+msgid "Description musicale et jugements d’écoute ; distinguer le genre de l’émotion et de l’instrumentation."
+msgstr "Musical description and listening ratings; distinguish genre from emotion and instrumentation."
+
+#: ../../samples.rst:89
+msgid "Langage harmonique"
+msgstr "Harmonic language"
+
+#: ../../samples.rst:90
+msgid "Tonalité, mode, progression, cadences et contrastes de consonance ; tension et résolution perçues à évaluer séparément."
+msgstr "Key, mode, progression, cadences and consonance contrasts; assess perceived tension and resolution separately."
+
+#: ../../samples.rst:91
+msgid "Partition et, pour la tension perçue, jugements d’écoute ; transposer ne change pas le mode ni la progression."
+msgstr "Score and, for perceived tension, listening ratings; transposition changes neither mode nor progression."
+
+#: ../../samples.rst:92
+msgid "Articulation et évolution"
+msgstr "Articulation and development"
+
+#: ../../samples.rst:93
+msgid "Sons détachés ou liés, attaques brèves ou progressives, notes tenues, contrastes et transitions entre passages."
+msgstr "Detached or connected sounds, brief or gradual onsets, sustained notes, contrasts and transitions between passages."
+
+#: ../../samples.rst:94
+msgid "Partition, réglages et audio effectivement produit ; certaines propriétés dépendent de la banque."
+msgstr "Score, settings and audio actually produced; some properties depend on the sound bank."
+
+#: ../../samples.rst:95
+msgid "Voix et paroles"
+msgstr "Voice and lyrics"
+
+#: ../../samples.rst:96
+msgid "Instrumental, voix sans paroles ou chant avec paroles ; langue et compréhension du texte."
+msgstr "Instrumental music, wordless vocals or singing with lyrics; language and comprehension of the words."
+
+#: ../../samples.rst:97
+msgid "Description de la source et réponse de l’auditeur pour la compréhension."
+msgstr "Description of the source and the listener's response on comprehension."
+
+#: ../../samples.rst:99
+msgid "La familiarité avec l’extrait, la pratique musicale et le contexte culturel sont des informations sur l’auditeur à recueillir séparément, plutôt que des propriétés fixes du fichier. Le tempo, la transposition et les vélocités restent des paramètres de génération ; les valeurs réellement utilisées doivent accompagner chaque rendu. Les catégories émotionnelles complètent les axes valence–activation sans imposer une émotion unique à chaque œuvre :cite:p:`samples-cowen_music_2020`. Les travaux musique–couleur motivent leur recueil séparé, sans fournir de palette universelle :cite:p:`samples-palmer_musiccolor_2013`. Les résultats sur le timbre motivent la comparaison des instruments, sans attribuer une couleur fixe à chacun :cite:p:`samples-reymore_color_2025`."
+msgstr "Familiarity with the excerpt, musical training and cultural context are listener information to collect separately, rather than fixed properties of the file. Tempo, transposition and velocities remain generation parameters; the values actually used must accompany each rendering. Emotion categories complement valence–arousal dimensions without assigning one emotion to each work :cite:p:`samples-cowen_music_2020`. Music–color research motivates collecting these dimensions separately without supplying a universal palette :cite:p:`samples-palmer_musiccolor_2013`. Timbre findings motivate comparisons between instruments without assigning a fixed color to each :cite:p:`samples-reymore_color_2025`."
+
+#: ../../samples.rst:106
+msgid "Articles et fiches de lecture"
+msgstr "Articles and reading notes"
+
+#: ../../samples.rst:108
+msgid "Sélection issue de la collection `Synesthésia <zotero://select/library/collections/UYA6J2LX>`_. Les liens « fiche » ouvrent les pièces jointes dans la bibliothèque Zotero locale ; les citations donnent accès aux références publiques."
+msgstr "Selection from the `Synesthésia <zotero://select/library/collections/UYA6J2LX>`_ collection. The “note” links open attachments in the local Zotero library; citations lead to public references."
+
+#: ../../samples.rst:111
+msgid "Références utiles au choix des stimuli"
+msgstr "References relevant to stimulus selection"
+
+#: ../../samples.rst:116
+msgid "Articles et fiches"
+msgstr "Articles and notes"
+
+#: ../../samples.rst:117
+msgid "Usage pour les exemples"
+msgstr "Use for examples"
+
+#: ../../samples.rst:118
+msgid "Profil émotionnel"
+msgstr "Emotional profile"
+
+#: ../../samples.rst:119
+msgid ":cite:p:`samples-cowen_music_2020` (`fiche Cowen <zotero://select/library/items/2SCDTM4N>`_) ; :cite:p:`samples-febbraio_colored_2026` (`fiche Febbraio <zotero://select/library/items/378QYFK5>`_)."
+msgstr ":cite:p:`samples-cowen_music_2020` (`Cowen note <zotero://select/library/items/2SCDTM4N>`_) ; :cite:p:`samples-febbraio_colored_2026` (`Febbraio note <zotero://select/library/items/378QYFK5>`_)."
+
+#: ../../samples.rst:120
+msgid "Comparer des profils émotionnels gradués et les choix de couleur ; ces travaux ne valident pas une estimation automatique de l’émotion."
+msgstr "Compare graded emotional profiles and color choices; these studies do not validate automatic emotion estimation."
+
+#: ../../samples.rst:121
+msgid "Genre musical"
+msgstr "Musical genre"
+
+#: ../../samples.rst:122
+msgid ":cite:p:`samples-whiteford_color_2018` (`fiche Whiteford <zotero://select/library/items/WUVY6SDV>`_) ; :cite:p:`samples-bortolotti_shade_2026` (`fiche Bortolotti <zotero://select/library/items/SVFL288F>`_)."
+msgstr ":cite:p:`samples-whiteford_color_2018` (`Whiteford note <zotero://select/library/items/WUVY6SDV>`_) ; :cite:p:`samples-bortolotti_shade_2026` (`Bortolotti note <zotero://select/library/items/SVFL288F>`_)."
+
+#: ../../samples.rst:123
+msgid "Élargir le corpus au-delà du classique ; distinguer genre, émotion et propriétés de l’extrait, encore confondus dans ces sélections limitées."
+msgstr "Extend the corpus beyond classical music; distinguish genre, emotion and excerpt properties, which remain confounded in these limited selections."
+
+#: ../../samples.rst:124
+msgid "Timbre et orchestration"
+msgstr "Timbre and orchestration"
+
+#: ../../samples.rst:125
+msgid ":cite:p:`samples-reymore_color_2025` (`fiche Reymore <zotero://select/library/items/Y6GWEVG8>`_) ; :cite:p:`samples-distefano_carnival_2025` (`fiche Di Stefano <zotero://select/library/items/9EY9UB2F>`_)."
+msgstr ":cite:p:`samples-reymore_color_2025` (`Reymore note <zotero://select/library/items/Y6GWEVG8>`_) ; :cite:p:`samples-distefano_carnival_2025` (`Di Stefano note <zotero://select/library/items/9EY9UB2F>`_)."
+
+#: ../../samples.rst:126
+msgid "Comparer instruments et versions d’un passage ; le contraste orchestre–piano du Carnaval change aussi l’arrangement et l’interprétation."
+msgstr "Compare instruments and versions of a passage; the orchestral–piano contrast in Carnival also changes the arrangement and performance."
+
+#: ../../samples.rst:127
+msgid "Harmonie et système musical"
+msgstr "Harmony and musical system"
+
+#: ../../samples.rst:128
+msgid ":cite:p:`samples-harashima_tonality_2025` (`fiche Harashima <zotero://select/library/items/Z8JP39F5>`_) ; :cite:p:`samples-chen_pentatonic_2025` (`fiche Chen <zotero://select/library/items/9SDXH4SP>`_)."
+msgstr ":cite:p:`samples-harashima_tonality_2025` (`Harashima note <zotero://select/library/items/Z8JP39F5>`_) ; :cite:p:`samples-chen_pentatonic_2025` (`Chen note <zotero://select/library/items/9SDXH4SP>`_)."
+
+#: ../../samples.rst:129
+msgid "Décrire catégories d’accords et modes ; étendre les essais au-delà du majeur/mineur occidental sans fixer une couleur par catégorie."
+msgstr "Describe chord categories and modes; extend trials beyond Western major/minor without assigning a color to each category."
+
+#: ../../samples.rst:130
+msgid "Complexité"
+msgstr "Complexity"
+
+#: ../../samples.rst:131
+msgid ":cite:p:`samples-osugi_complexity_2026` (`fiche Osugi <zotero://select/library/items/7UIWC3VZ>`_)."
+msgstr ":cite:p:`samples-osugi_complexity_2026` (`Osugi note <zotero://select/library/items/7UIWC3VZ>`_)."
+
+#: ../../samples.rst:132
+msgid "Varier répétitions et transitions pour examiner le rapport entre complexité sonore et visuelle ; l’étude utilise de courtes séquences, pas des morceaux polyphoniques."
+msgstr "Vary repetitions and transitions to examine the relationship between auditory and visual complexity; the study uses short sequences, not polyphonic pieces."
+
+#: ../../samples.rst:133
+msgid "Expressivité et mouvement"
+msgstr "Expressivity and movement"
+
+#: ../../samples.rst:134
+msgid ":cite:p:`samples-curwen_action_2024` (`fiche Curwen <zotero://select/library/items/7TZYLQQM>`_) ; :cite:p:`samples-spence_midlevel_2025` (`fiche Spence <zotero://select/library/items/X7F79FI2>`_)."
+msgstr ":cite:p:`samples-curwen_action_2024` (`Curwen note <zotero://select/library/items/7TZYLQQM>`_) ; :cite:p:`samples-spence_midlevel_2025` (`Spence note <zotero://select/library/items/X7F79FI2>`_)."
+
+#: ../../samples.rst:135
+msgid "Comparer rendu mécanique et phrasé expressif ; examiner contour, rythme et mouvement comme pistes distinctes de la seule émotion."
+msgstr "Compare mechanical rendering with expressive phrasing; examine contour, rhythm and movement as directions distinct from emotion alone."
+
+#: ../../samples.rst:138
+msgid "Préparation des variantes"
+msgstr "Preparing variants"
+
+#: ../../samples.rst:140
+msgid "Pour comparer les instruments, conserver d’abord les mêmes notes, le même rythme et un niveau sonore comparable, puis faire varier l’instrument ou la banque. Conserver la référence du moteur, de la banque et des réglages dans les résultats permet d’étudier les changements entre versions sans les figer systématiquement. Pour une scène multipiste, générer les parties séparément et calculer leur somme avant toute compression avec perte. Les MP3 partagés servent aux exemples ; les références sans perte et les rendus générés restent dans ``samples/local/``, exclu de Git. Les crédits et licences des extraits distribués figurent dans ``samples/README.md``. Les paramètres techniques de chaque extrait audio sont dans le ``manifest.json`` de son dossier. Les sources et licences propres aux cinq MIDI figurent dans ``samples/midi/manifest.json``. Les pistes des éditions pour piano correspondent aux portées et peuvent mêler mélodie et accords ; elles ne constituent pas toutes des instruments indépendants."
+msgstr "To compare instruments, first keep the same notes, rhythm and a comparable sound level, then vary the instrument or sound bank. Recording the engine, sound bank and settings with the results makes it possible to study changes between versions without always freezing those versions. For a multitrack scene, generate the parts separately and calculate their sum before any lossy compression. The shared MP3 files serve as examples; lossless references and generated renderings remain in ``samples/local/``, which is excluded from Git. Credits and licenses for distributed excerpts are in ``samples/README.md``. The technical settings for each audio excerpt are in its directory’s ``manifest.json``. Sources and licenses for the five MIDI files are in ``samples/midi/manifest.json``. Tracks in piano editions correspond to staves and may mix melody and chords; they are not all independent instruments."
+
+#: ../../samples.rst:151
+msgid "Références bibliographiques"
+msgstr ""

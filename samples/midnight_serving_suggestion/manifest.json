@@ -1,0 +1,115 @@
+{
+  "title": "Midnight Serving Suggestion",
+  "artist": "Mr_Yesterday (D A Ayer)",
+  "year": 2022,
+  "source_url": "https://ccmixter.org/files/Mr_Yesterday/65869",
+  "license": "CC-BY-3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0/",
+  "archive_url": "https://ccmixter.org/content/Mr_Yesterday/Mr_Yesterday_-_Midnight_Serving_Suggestion.zip",
+  "archive_sha256": "4b4c4711b6acf7a026e6ee929dd252d17e73898a7dfa9047ff15b81d78a7a7dc",
+  "start_seconds": 106,
+  "duration_seconds": 20,
+  "sample_rate_hz": 48000,
+  "channels": 2,
+  "frames": 960000,
+  "encoding": "MP3 VBR",
+  "common_gain": 1.0,
+  "sources": {
+	"vocals": {
+	  "file": "midnightsCome_T03_VoxFx.flac",
+	  "sample_rate_hz": 96000,
+	  "channels": 2,
+	  "frames": 13664230,
+	  "sha256": "9ea23336c98e896aaebcdaaba4be56e2862283bb4e6157eee1a6d3656ca5ce78"
+	},
+	"bass": {
+	  "file": "midnightsCome_T03_Bass.flac",
+	  "sample_rate_hz": 96000,
+	  "channels": 2,
+	  "frames": 13664230,
+	  "sha256": "6fb92ae23b8e2d56ca8a9b20f620b8c4292f30ae9edb386748c7ce96778ea3da"
+	},
+	"drums": {
+	  "file": "midnightsCome_T03_DrumKit.flac",
+	  "sample_rate_hz": 96000,
+	  "channels": 2,
+	  "frames": 13664230,
+	  "sha256": "bf3f8406250f08a30be1a222dbbe3bdf03bb1af186da8718ef32850dc49fedf9"
+	},
+	"piano": {
+	  "file": "midnightsCome_T03_Piano.flac",
+	  "sample_rate_hz": 96000,
+	  "channels": 2,
+	  "frames": 13664230,
+	  "sha256": "a9869c4f0e60cdde38ef0eaf862a97f99aae9b978cadaea1660bf17a059b28a0"
+	},
+	"saxophone": {
+	  "file": "midnightsCome_T03_SaxAlto.flac",
+	  "sample_rate_hz": 96000,
+	  "channels": 2,
+	  "frames": 13664230,
+	  "sha256": "e891c3b789876fffe2d29d2402fface2406ec657e05979453fcdf87142c87cab"
+	}
+  },
+  "files": {
+	"vocals.mp3": {
+	  "sha256": "08213ea5956b5d39df337fa07a61818aa28d5d5e4e76e81f9a17b10d019279ef",
+	  "bytes": 171264,
+	  "peak": 0.3155800998210907,
+	  "rms": 0.06646695146622085,
+	  "frames": 960000
+	},
+	"bass.mp3": {
+	  "sha256": "6f470bacc00079c147b561378212573181a7db009f68665b941be92cde114c62",
+	  "bytes": 94872,
+	  "peak": 0.29729577898979187,
+	  "rms": 0.04737122290622649,
+	  "frames": 960000
+	},
+	"drums.mp3": {
+	  "sha256": "71cf4374aa95e7dd9c07da224100a7818e1f54c38cdd73adee43da4275dc8af9",
+	  "bytes": 208104,
+	  "peak": 0.27684468030929565,
+	  "rms": 0.02002458749259119,
+	  "frames": 960000
+	},
+	"piano.mp3": {
+	  "sha256": "60d0f969c718533bd66762396320d88324e84d708c2376c6bec8ac4962d2266e",
+	  "bytes": 205248,
+	  "peak": 0.2672824263572693,
+	  "rms": 0.02749658876349884,
+	  "frames": 960000
+	},
+	"saxophone.mp3": {
+	  "sha256": "c3c40a933045aa23b2d23a3b7b3d33197d15b379dced6bb2e62361f8f95fef4b",
+	  "bytes": 203208,
+	  "peak": 0.28735390305519104,
+	  "rms": 0.05428722748933899,
+	  "frames": 960000
+	},
+	"mixture.mp3": {
+	  "sha256": "3cc2412eb5ea58f0afb9d31d638af900213273a0d229b714bd1056c176e6a52e",
+	  "bytes": 240096,
+	  "peak": 0.5800891518592834,
+	  "rms": 0.1042852777441304,
+	  "frames": 960000
+	}
+  },
+  "source_sample_rate_hz": 96000,
+  "encoder": {
+	"library": "libsndfile-1.2.2",
+	"vbr_quality": 0.6
+  },
+  "resampling": {
+	"method": "scipy.signal.resample_poly",
+	"up": 1,
+	"down": 2,
+	"window": [
+	  "kaiser",
+	  5.0
+	],
+	"padtype": "constant"
+  },
+  "mixture_construction": "Sum of lossless PCM24 references before resampling and independent MP3 encoding",
+  "lossless_reference_directory": "../local/midnight_serving_suggestion"
+}
