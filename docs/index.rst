@@ -53,6 +53,7 @@ Il vise à transformer des caractéristiques d'un signal musical en une représe
 
    license
    specification
+   samples
    glossary
    api/synesthesia
    todo

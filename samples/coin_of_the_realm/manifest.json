@@ -1,0 +1,87 @@
+{
+  "title": "Coin of the Realm",
+  "artist": "Mr_Yesterday (D A Ayer)",
+  "year": 2020,
+  "source_url": "https://ccmixter.org/files/Mr_Yesterday/62543",
+  "license": "CC-BY-3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0/",
+  "archive_url": "https://ccmixter.org/content/Mr_Yesterday/Mr_Yesterday_-_Coin_of_the_Realm_1.zip",
+  "archive_sha256": "ba7dcc75da7431d8de018b33ecb0758b70cb08b6866e50a29a91bf442eab515a",
+  "start_seconds": 30,
+  "duration_seconds": 20,
+  "sample_rate_hz": 48000,
+  "channels": 1,
+  "frames": 960000,
+  "encoding": "MP3 VBR",
+  "common_gain": 1.0,
+  "sources": {
+	"vocals": {
+	  "file": "coinOfTheRealmV7-003_Vox_Fx.flac",
+	  "sample_rate_hz": 96000,
+	  "channels": 1,
+	  "frames": 27315213,
+	  "sha256": "be471817dedeb76e965c437ae297e02c7d56eacf7eb273122d6e630642b6c847"
+	},
+	"guitar_lead": {
+	  "file": "coinOfTheRealmV7-004_Guitar_Lead.flac",
+	  "sample_rate_hz": 96000,
+	  "channels": 1,
+	  "frames": 27315213,
+	  "sha256": "cde97809bacd974134e5e4b283047663b67642713744152b64e501e4598ef969"
+	},
+	"guitar_rhythm": {
+	  "file": "coinOfTheRealmV7-005_Guitar_Rhythm.flac",
+	  "sample_rate_hz": 96000,
+	  "channels": 1,
+	  "frames": 27315213,
+	  "sha256": "fe63cbe2d11f88ec5ea4030fc17763babc2a5d282c1f6325c6ca2a2dabd7e3bc"
+	}
+  },
+  "files": {
+	"vocals.mp3": {
+	  "sha256": "420bf6b6f997917df25b45263fa14bb90d7f2914a858d041037893378ebce834",
+	  "bytes": 145946,
+	  "peak": 0.335723876953125,
+	  "rms": 0.048719959697717904,
+	  "frames": 960000
+	},
+	"guitar_lead.mp3": {
+	  "sha256": "0f2e7655965080b651f69298a43eb8bce5525595648df21c18bf7fa21cab3241",
+	  "bytes": 139274,
+	  "peak": 0.34503173828125,
+	  "rms": 0.058820556847174806,
+	  "frames": 960000
+	},
+	"guitar_rhythm.mp3": {
+	  "sha256": "b7e1542a7c18363a56672b66b9fb6e73cedb695d8b399cb067201a477510db84",
+	  "bytes": 105314,
+	  "peak": 0.26702880859375,
+	  "rms": 0.04154251293692815,
+	  "frames": 960000
+	},
+	"mixture.mp3": {
+	  "sha256": "91b33f455429a2e5caca89bb1aaee8837de4f62739683d27b340ecb7476f8262",
+	  "bytes": 170666,
+	  "peak": 0.55413818359375,
+	  "rms": 0.08665679757176878,
+	  "frames": 960000
+	}
+  },
+  "source_sample_rate_hz": 96000,
+  "encoder": {
+	"library": "libsndfile-1.2.2",
+	"vbr_quality": 0.6
+  },
+  "resampling": {
+	"method": "scipy.signal.resample_poly",
+	"up": 1,
+	"down": 2,
+	"window": [
+	  "kaiser",
+	  5.0
+	],
+	"padtype": "constant"
+  },
+  "mixture_construction": "Sum of lossless PCM24 references before resampling and independent MP3 encoding",
+  "lossless_reference_directory": "../local/coin_of_the_realm"
+}
