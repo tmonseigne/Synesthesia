@@ -1,0 +1,90 @@
+# Traductions anglaises de Synesthesia.
+# Copyright (C) 2026, Thibaut Monseigne
+# Distribué sous la même licence que le projet Synesthesia.
+msgid ""
+msgstr ""
+"Project-Id-Version: Synesthesia \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-18 11:06+0100\n"
+"Language: en\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../api/synesthesia.Analysis.Temporal.rst:2
+msgid "Temporal"
+msgstr ""
+
+#: of synesthesia.Analysis.Temporal:1
+msgid "Calcule des mesures temporelles sur les échantillons audio décodés."
+msgstr "Computes time-domain measurements from decoded audio samples."
+
+#: of synesthesia.Analysis.Temporal.compute_times:1
+msgid "Calcule les temps centraux des fenêtres successives, dernière fenêtre incomplète comprise."
+msgstr "Computes the center times of successive windows, including an incomplete final window."
+
+#: ../../api/synesthesia.Analysis.Temporal.rst
+msgid "Paramètres"
+msgstr "Parameters"
+
+#: of synesthesia.Analysis.Temporal.compute_times:3
+msgid "Nombre d'échantillons par canal."
+msgstr "Number of samples per channel."
+
+#: of synesthesia.Analysis.Temporal.compute_rms:9
+#: synesthesia.Analysis.Temporal.compute_times:4
+msgid "Fréquence d'échantillonnage strictement positive, en hertz."
+msgstr "Strictly positive sample rate, in hertz."
+
+#: of synesthesia.Analysis.Temporal.compute_rms:10
+#: synesthesia.Analysis.Temporal.compute_times:5
+msgid "Nombre strictement positif d'échantillons par fenêtre et par canal."
+msgstr "Strictly positive number of samples per window and per channel."
+
+#: ../../api/synesthesia.Analysis.Temporal.rst
+msgid "Renvoie"
+msgstr "Returns"
+
+#: of synesthesia.Analysis.Temporal.compute_times:6
+msgid "Tableau 1D des temps centraux en secondes."
+msgstr "1D array of window-center times in seconds."
+
+#: ../../api/synesthesia.Analysis.Temporal.rst
+msgid "Type renvoyé"
+msgstr "Return type"
+
+#: of synesthesia.Analysis.Temporal.compute_window_rms:1
+msgid "Calcule le RMS d'une fenêtre non vide, sans mélange préalable des canaux."
+msgstr "Computes the RMS of a non-empty window without mixing channels beforehand."
+
+#: of synesthesia.Analysis.Temporal.compute_rms:8
+#: synesthesia.Analysis.Temporal.compute_window_rms:3
+#: synesthesia.Analysis.Temporal.compute_zero_crossing_rate:3
+msgid "Amplitudes finies rapportées à la pleine échelle numérique, de forme (échantillons, canaux)."
+msgstr "Finite amplitudes relative to digital full scale, with shape (samples, channels)."
+
+#: of synesthesia.Analysis.Temporal.compute_window_rms:4
+msgid "RMS en pleine échelle."
+msgstr "Full-scale RMS."
+
+#: of synesthesia.Analysis.Temporal.compute_zero_crossing_rate:1
+msgid "Calcule la fraction de transitions de signe, moyennée sur les canaux ; zéro est traité comme positif."
+msgstr "Computes the fraction of sign transitions averaged across channels; zero is treated as positive."
+
+#: of synesthesia.Analysis.Temporal.compute_zero_crossing_rate:4
+msgid "Taux entre 0 et 1, ou zéro si la fenêtre contient moins de deux échantillons."
+msgstr "Rate between 0 and 1, or zero if the window contains fewer than two samples."
+
+#: of synesthesia.Analysis.Temporal.compute_rms:1
+msgid "Calcule le RMS sur des fenêtres successives sans recouvrement."
+msgstr "Computes RMS over successive non-overlapping windows."
+
+#: of synesthesia.Analysis.Temporal.compute_rms:3
+msgid "Le RMS porte sur les échantillons et canaux de chaque fenêtre, sans mélange préalable des canaux. La dernière fenêtre utilise les échantillons restants, sans ajout de zéros. Une fenêtre commençant à l'indice s et contenant n échantillons est datée à (s + n / 2) / sample_rate secondes. Les entrées sont supposées validées en amont."
+msgstr "RMS covers the samples and channels in each window without mixing channels beforehand. The final window uses the remaining samples without zero padding. A window starting at index s and containing n samples is timestamped at (s + n / 2) / sample_rate seconds. Inputs are assumed to have been validated upstream."
+
+#: of synesthesia.Analysis.Temporal.compute_rms:11
+msgid "Tableaux 1D des temps centraux en secondes et des RMS en pleine échelle ; vides si le signal est vide."
+msgstr "1D arrays of window-center times in seconds and full-scale RMS values; empty if the signal is empty."

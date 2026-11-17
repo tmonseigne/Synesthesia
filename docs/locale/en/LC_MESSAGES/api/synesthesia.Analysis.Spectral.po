@@ -1,0 +1,107 @@
+# Traductions anglaises de Synesthesia.
+# Copyright (C) 2026, Thibaut Monseigne
+# Distribué sous la même licence que le projet Synesthesia.
+msgid ""
+msgstr ""
+"Project-Id-Version: Synesthesia \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-20 16:55+0100\n"
+"Language: en\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../api/synesthesia.Analysis.Spectral.rst:2
+msgid "Spectral"
+msgstr ""
+
+#: of synesthesia.Analysis.Spectral:1
+msgid "Calcule les spectres de puissance et leurs descripteurs."
+msgstr "Computes power spectra and their descriptors."
+
+#: of synesthesia.Analysis.Spectral.compute_power_spectrum:1
+msgid "Calcule le spectre de puissance unilatéral d'une fenêtre, sans mélange préalable des canaux."
+msgstr "Computes the one-sided power spectrum of a window without mixing channels beforehand."
+
+#: ../../api/synesthesia.Analysis.Spectral.rst
+msgid "Paramètres"
+msgstr "Parameters"
+
+#: of synesthesia.Analysis.Spectral.compute_power_spectrum:3
+msgid "Fenêtre non vide d'amplitudes finies, de forme (échantillons, canaux)."
+msgstr "Non-empty window of finite amplitudes, with shape (samples, channels)."
+
+#: of synesthesia.Analysis.Spectral.compute_power_spectrum:4
+msgid "Taille de FFT au moins égale à la longueur de la fenêtre ; les échantillons manquants sont nuls."
+msgstr "FFT size at least equal to the window length; missing samples are zero."
+
+#: ../../api/synesthesia.Analysis.Spectral.rst
+msgid "Renvoie"
+msgstr "Returns"
+
+#: of synesthesia.Analysis.Spectral.compute_power_spectrum:5
+msgid "Puissance par fréquence en pleine échelle au carré, dont la somme vaut le RMS au carré."
+msgstr "Power per frequency in squared full-scale units, whose sum equals RMS squared."
+
+#: ../../api/synesthesia.Analysis.Spectral.rst
+msgid "Type renvoyé"
+msgstr "Return type"
+
+#: of synesthesia.Analysis.Spectral.compute_spectral_moments:1
+msgid "Calcule le centroïde et la largeur spectrale à partir des mêmes pondérations."
+msgstr "Computes the spectral centroid and bandwidth using the same weights."
+
+#: of synesthesia.Analysis.Spectral.compute_spectral_moments:3
+#: synesthesia.Analysis.Spectral.compute_spectral_rolloff:3
+msgid "Spectre de puissance normalisé à somme 1."
+msgstr "Power spectrum normalized to sum to 1."
+
+#: of synesthesia.Analysis.Spectral.compute_spectral_moments:4
+msgid "Fréquences du spectre, en hertz."
+msgstr "Spectrum frequencies, in hertz."
+
+#: of synesthesia.Analysis.Spectral.compute_spectral_moments:5
+msgid "Centroïde et écart-type pondérés par la puissance, en hertz."
+msgstr "Power-weighted centroid and standard deviation, in hertz."
+
+#: of synesthesia.Analysis.Spectral.compute_spectral_rolloff:1
+msgid "Recherche la première fréquence où la puissance cumulée atteint 95 %."
+msgstr "Finds the first frequency where cumulative power reaches 95%."
+
+#: of synesthesia.Analysis.Spectral.compute_spectral_rolloff:4
+msgid "Fréquences croissantes du spectre, en hertz."
+msgstr "Ascending spectrum frequencies, in hertz."
+
+#: of synesthesia.Analysis.Spectral.compute_spectral_rolloff:5
+msgid "Fréquence de roll-off en hertz."
+msgstr "Roll-off frequency in hertz."
+
+#: of synesthesia.Analysis.Spectral.compute_spectral_flatness:1
+msgid "Calcule la platitude d'un spectre de puissance non nul."
+msgstr "Computes the flatness of a non-zero power spectrum."
+
+#: of synesthesia.Analysis.Spectral.compute_spectral_flatness:3
+msgid "Puissances non négatives, de somme strictement positive."
+msgstr "Non-negative power values with a strictly positive sum."
+
+#: of synesthesia.Analysis.Spectral.compute_spectral_flatness:4
+msgid "Rapport des moyennes géométrique et arithmétique, entre 0 et 1."
+msgstr "Ratio of geometric and arithmetic means, between 0 and 1."
+
+#: of synesthesia.Analysis.Spectral.compute_spectral_flux:1
+msgid "Calcule la norme des hausses de puissance entre deux spectres successifs."
+msgstr "Computes the norm of power increases between two successive spectra."
+
+#: of synesthesia.Analysis.Spectral.compute_spectral_flux:3
+msgid "Spectre de puissance courant, normalisé à somme 1 ou nul au silence."
+msgstr "Current power spectrum, normalized to sum to 1 or zero during silence."
+
+#: of synesthesia.Analysis.Spectral.compute_spectral_flux:4
+msgid "Spectre de puissance précédent, normalisé à somme 1 ou nul au silence."
+msgstr "Previous power spectrum, normalized to sum to 1 or zero during silence."
+
+#: of synesthesia.Analysis.Spectral.compute_spectral_flux:5
+msgid "Norme euclidienne des différences positives."
+msgstr "Euclidean norm of positive differences."

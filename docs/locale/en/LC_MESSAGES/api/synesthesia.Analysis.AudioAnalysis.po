@@ -1,0 +1,115 @@
+# Traductions anglaises de Synesthesia.
+# Copyright (C) 2026, Thibaut Monseigne
+# Distribué sous la même licence que le projet Synesthesia.
+msgid ""
+msgstr ""
+"Project-Id-Version: Synesthesia \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-20 16:55+0100\n"
+"Language: en\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../api/synesthesia.Analysis.AudioAnalysis.rst:2
+msgid "AudioAnalysis"
+msgstr ""
+
+#: of synesthesia.Analysis.AudioAnalysis.AudioAnalysis:1
+msgid "Contient les mesures par fenêtre et leur axe temporel commun."
+msgstr "Contains per-window measurements and their shared time axis."
+
+#: ../../api/synesthesia.Analysis.AudioAnalysis.rst of
+#: synesthesia.Analysis.AudioAnalysis.AudioAnalysis
+msgid "Paramètres"
+msgstr "Parameters"
+
+#: ../../api/synesthesia.Analysis.AudioAnalysis.rst:9
+msgid "Attributs"
+msgstr "Attributes"
+
+#: of synesthesia.Analysis.AudioAnalysis.AudioAnalysis.times:1
+msgid "Temps centraux des fenêtres, en secondes."
+msgstr "Window-center times, in seconds."
+
+#: of synesthesia.Analysis.AudioAnalysis.AudioAnalysis.rms:1
+msgid "RMS en pleine échelle."
+msgstr "Full-scale RMS."
+
+#: of synesthesia.Analysis.AudioAnalysis.AudioAnalysis.peak_amplitude:1
+msgid "Amplitude absolue maximale par fenêtre, tous canaux confondus."
+msgstr "Maximum absolute amplitude per window across all channels."
+
+#: of synesthesia.Analysis.AudioAnalysis.AudioAnalysis.zero_crossing_rate:1
+msgid "Fraction de transitions de signe, moyennée sur les canaux ; zéro est traité comme positif."
+msgstr "Fraction of sign transitions averaged across channels; zero is treated as positive."
+
+#: of synesthesia.Analysis.AudioAnalysis.AudioAnalysis.frequencies:1
+msgid "Fréquences du spectre, en hertz."
+msgstr "Spectrum frequencies, in hertz."
+
+#: of synesthesia.Analysis.AudioAnalysis.AudioAnalysis.spectrum:1
+msgid "Puissance par fréquence en pleine échelle au carré, de forme (fenêtres, fréquences)."
+msgstr "Power per frequency in squared full-scale units, with shape (windows, frequencies)."
+
+#: of synesthesia.Analysis.AudioAnalysis.AudioAnalysis.spectral_centroid:1
+msgid "Centroïde pondéré par la puissance, en hertz."
+msgstr "Power-weighted centroid, in hertz."
+
+#: of synesthesia.Analysis.AudioAnalysis.AudioAnalysis.spectral_bandwidth:1
+msgid "Écart-type des fréquences pondéré par la puissance, en hertz."
+msgstr "Power-weighted standard deviation of frequencies, in hertz."
+
+#: of synesthesia.Analysis.AudioAnalysis.AudioAnalysis.spectral_rolloff:1
+msgid "Fréquence en hertz où la puissance cumulée atteint 95 %."
+msgstr "Frequency in hertz where cumulative power reaches 95%."
+
+#: of synesthesia.Analysis.AudioAnalysis.AudioAnalysis.spectral_flatness:1
+msgid "Rapport des moyennes géométrique et arithmétique de la puissance, entre 0 et 1."
+msgstr "Ratio of the geometric and arithmetic means of power, between 0 and 1."
+
+#: of synesthesia.Analysis.AudioAnalysis.AudioAnalysis.spectral_flux:1
+msgid "Norme des hausses de puissance entre spectres normalisés à somme 1 ; zéro pour la première fenêtre."
+msgstr "Norm of power increases between spectra normalized to sum to 1; zero for the first window."
+
+#: ../../api/synesthesia.Analysis.AudioAnalysis.rst:24
+msgid "Méthodes"
+msgstr "Methods"
+
+#: ../../api/synesthesia.Analysis.AudioAnalysis.rst:27
+msgid "Divers"
+msgstr "Miscellaneous"
+
+#: of synesthesia.Analysis.AudioAnalysis.AudioAnalysis.analyze:1
+msgid "Calcule les mesures sur des fenêtres rectangulaires sans recouvrement, avec des entrées validées en amont."
+msgstr "Computes measurements over non-overlapping rectangular windows with inputs validated upstream."
+
+#: of synesthesia.Analysis.AudioAnalysis.AudioAnalysis.analyze:3
+msgid "Les canaux sont combinés par leurs puissances, sans annulation de phase entre canaux. La somme du spectre retrouve le RMS au carré ; seule la FFT complète la dernière fenêtre par des zéros. Au silence, les descripteurs spectraux hors flux valent ``NaN`` ; le spectre et les mesures temporelles restent nuls."
+msgstr "Channels are combined through their powers, without phase cancellation between channels. The sum of the spectrum equals RMS squared; only the FFT zero-pads the final window. During silence, spectral descriptors other than flux are ``NaN``; the spectrum and time-domain measurements remain zero."
+
+#: of synesthesia.Analysis.AudioAnalysis.AudioAnalysis.analyze:7
+msgid "Amplitudes finies rapportées à la pleine échelle numérique, de forme (échantillons, canaux)."
+msgstr "Finite amplitudes relative to digital full scale, with shape (samples, channels)."
+
+#: of synesthesia.Analysis.AudioAnalysis.AudioAnalysis.analyze:8
+msgid "Fréquence d'échantillonnage strictement positive, en hertz."
+msgstr "Strictly positive sample rate, in hertz."
+
+#: of synesthesia.Analysis.AudioAnalysis.AudioAnalysis.analyze:9
+msgid "Nombre strictement positif d'échantillons par fenêtre et par canal."
+msgstr "Strictly positive number of samples per window and per channel."
+
+#: ../../api/synesthesia.Analysis.AudioAnalysis.rst
+msgid "Renvoie"
+msgstr "Returns"
+
+#: of synesthesia.Analysis.AudioAnalysis.AudioAnalysis.analyze:10
+msgid "Mesures alignées sur ``times`` ; l'axe ``frequencies`` décrit les colonnes de ``spectrum``."
+msgstr "Measurements aligned with ``times``; the ``frequencies`` axis describes the columns of ``spectrum``."
+
+#: ../../api/synesthesia.Analysis.AudioAnalysis.rst
+msgid "Type renvoyé"
+msgstr "Return type"
