@@ -53,7 +53,7 @@ msgstr "Duration in seconds."
 
 #: ../../api/synesthesia.Tools.Ui.rst
 msgid "Renvoie"
-msgstr "Return"
+msgstr "Returns"
 
 #: of synesthesia.Tools.Ui.format_time:6
 msgid "Durée au format ``HH:MM:SS``."
