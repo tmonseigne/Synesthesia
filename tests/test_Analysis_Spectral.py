@@ -9,6 +9,15 @@ from synesthesia.Analysis import Spectral
 
 
 # --------------------------------------------------
+def test_a_weighting():
+	"""Vérifie la pondération A (IEC 61672-1)."""
+	frequencies = np.geomspace(1000, 5000, 10)
+	gains = Spectral.a_weighting(frequencies)
+	ref = [1.00001629, 1.05657125, 1.10023314, 1.13119676, 1.15008114, 1.15744748, 1.15344591, 1.13762867, 1.1089408, 1.06591287]
+	np.testing.assert_allclose(gains, ref, atol=1e-8)
+
+
+# --------------------------------------------------
 def test_compute_power_spectrum():
 	"""Vérifie la puissance de la composante continue et le zero-padding d'une fenêtre courte."""
 	np.testing.assert_array_equal(Spectral.compute_power_spectrum(np.full((4, 1), 0.5), 4), [0.25, 0, 0])
