@@ -7,6 +7,19 @@ from numpy.typing import NDArray
 
 
 # --------------------------------------------------
+def a_weighting(frequencies: NDArray[np.float64]) -> NDArray[np.float64]:
+	"""
+	Calcule le gain d'amplitude de la pondération A (IEC 61672-1).
+
+	:param frequencies: Fréquences non négatives, en hertz.
+	:return: Gains linéaires, nuls à zéro hertz. Leur carré pondère une puissance spectrale.
+	"""
+	squared = frequencies ** 2
+	return (10 ** (2 / 20) * (12194 ** 2 * squared ** 2)
+			/ ((squared + 20.6 ** 2) * np.sqrt((squared + 107.7 ** 2) * (squared + 737.9 ** 2)) * (squared + 12194 ** 2)))
+
+
+# --------------------------------------------------
 def compute_power_spectrum(samples: NDArray[np.float64], fft_size: int) -> NDArray[np.float64]:
 	"""
 	Calcule le spectre de puissance unilatéral d'une fenêtre, sans mélange préalable des canaux.
