@@ -1,0 +1,18 @@
+{# La racine anglaise ajoute un niveau à la profondeur du document. #}
+{% set site_root = '../' * (pagename.count('/') + (current_language_code != default_language_code)|int) %}
+{% set language_title = 'Language' if current_language_code == 'en' else 'Langue' %}
+<nav class="rst-versions" aria-label="{{ language_title }}">
+  <div class="rst-current-version">{{ language_title }}: {{ current_language_code }}</div>
+  <div class="rst-other-versions" style="display: block;">
+    <dl>
+      <dt>{{ 'Languages' if current_language_code == 'en' else 'Langues' }}</dt>
+      {% for label, code in languages %}
+      {% set prefix = '' if code == default_language_code else code ~ '/' %}
+      <dd>
+        <a href="{{ site_root ~ prefix ~ pagename ~ '.html' }}" lang="{{ code }}" hreflang="{{ code }}"
+           {% if code == current_language_code %}aria-current="page"{% endif %}>{{ label }}</a>
+      </dd>
+      {% endfor %}
+    </dl>
+  </div>
+</nav>

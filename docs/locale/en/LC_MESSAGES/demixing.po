@@ -1,0 +1,295 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, Thibaut Monseigne
+# This file is distributed under the same license as the Synesthesia package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Synesthesia \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-02 21:07+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: Thibaut <monseignethibaut@gmail.com>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../demixing.rst:2
+msgid "Démixage voix et accompagnement"
+msgstr ""
+
+#: ../../demixing.rst:5
+msgid "Intérêt pour Synesthesia"
+msgstr ""
+
+#: ../../demixing.rst:7
+msgid "Séparer la voix et l’accompagnement permet d’extraire des caractéristiques temporelles et spectrales propres à chacun et de les relier à des éléments visuels distincts. Par exemple, une animation peut suivre les phrases chantées pendant qu’une autre représente la dynamique de l’accompagnement. Les fuites entre les deux pistes peuvent déclencher une réaction visuelle sur la mauvaise source."
+msgstr ""
+
+#: ../../demixing.rst:12
+msgid "Méthode"
+msgstr ""
+
+#: ../../demixing.rst:14
+msgid "Le premier traitement accepte un mélange mono ou stéréo et produit deux pistes, voix et accompagnement. Le modèle préentraîné Hybrid Transformer Demucs combine les représentations temporelle et spectrale pour estimer la voix :cite:p:`demix-rouard_hybrid_2023`. L’accompagnement est calculé par différence avec le mélange. La recombinaison reproduit donc le mélange à la précision numérique près, même lorsque l’estimation attribue certains sons à la mauvaise piste."
+msgstr ""
+
+#: ../../demixing.rst:19
+msgid "Un second traitement pourra analyser le seul accompagnement pour en extraire automatiquement plusieurs sources. Les essais précédents avec BS-RoFormer ont évalué des sorties instrumentales choisies à l’avance :cite:p:`demix-lu_music_2024`. Ils renseignent sur la qualité de ces sorties ciblées et laissent ouverte la question de la découverte des sources d’un morceau inconnu."
+msgstr ""
+
+#: ../../demixing.rst:24
+msgid "Extraits et références"
+msgstr ""
+
+#: ../../demixing.rst:26
+msgid "Les deux extraits de 20 secondes proviennent de morceaux publiés par Mr_Yesterday (D A Ayer) sous licence `CC BY 3.0 <https://creativecommons.org/licenses/by/3.0/>`_. Leur intérêt expérimental vient de la disponibilité de pistes alignées, utilisables comme références pour une comparaison à l’écoute et par mesure."
+msgstr ""
+
+#: ../../demixing.rst:29
+msgid "`Coin of the Realm <https://ccmixter.org/files/Mr_Yesterday/62543>`_ (2020, 30–50 s) mêle une voix traitée et deux guitares issues du MIDI, en mono. Il sert de cas simple pour séparer le chant et l’accompagnement."
+msgstr ""
+
+#: ../../demixing.rst:30
+msgid "`Midnight Serving Suggestion <https://ccmixter.org/files/Mr_Yesterday/65869>`_ (2022, 106–126 s) mêle voix, basse, batterie, piano et saxophone alto, en stéréo. Les sources se superposent sur une grande partie de l’extrait."
+msgstr ""
+
+#: ../../demixing.rst:32
+msgid "Le séparateur reçoit uniquement le mélange MP3 à 48 kHz, reconstruit avant compression par sommation des pistes d’origine. L’évaluation utilise les pistes MP3 à 48 kHz du dépôt, en local comme en CI. La référence de l’accompagnement est la somme des pistes instrumentales alignées après décodage. Le :doc:`catalogue des échantillons <samples>` décrit leur provenance et leurs usages."
+msgstr ""
+
+#: ../../demixing.rst:38
+msgid "Mesures"
+msgstr ""
+
+#: ../../demixing.rst:40
+msgid "Le :term:`SI-SDR` (*Scale-Invariant Signal-to-Distortion Ratio*, rapport signal sur distorsion invariant au gain) compare la forme d’onde estimée à une version de la référence ajustée par un gain global :cite:p:`demix-leroux_sdr_2019`. Le score est le rapport entre l’énergie de la partie de l’estimation alignée sur cette référence et l’énergie du résidu, exprimé en dB. Un SI-SDR de 10 dB correspond à dix fois plus d’énergie dans la partie alignée que dans le résidu."
+msgstr ""
+
+#: ../../demixing.rst
+msgid "Lire les colonnes du tableau"
+msgstr ""
+
+#: ../../demixing.rst:46
+msgid "**SI-SDR / SI-SDR A (dB)**"
+msgstr ""
+
+#: ../../demixing.rst:47
+msgid "Fidélité après ajustement du gain. La variante A donne aux fréquences le poids énergétique :math:`A(f)^2`, à la fois pour l’ajustement du gain et pour la mesure du résidu. Une valeur élevée indique une meilleure ressemblance selon le score. La :doc:`page sur la perception auditive <auditory_perception>` explique cette pondération :cite:p:`demix-iec_sound-level_2013`."
+msgstr ""
+
+#: ../../demixing.rst:50
+msgid "**Pic moyen / centroïde (Hz)**"
+msgstr ""
+
+#: ../../demixing.rst:51
+msgid "La flèche va de la référence vers l’estimation. Le pic moyen est la fréquence la plus énergétique du spectre moyen. Le centroïde est la moyenne des fréquences pondérée par leur puissance. Un pic peut correspondre à une harmonique."
+msgstr ""
+
+#: ../../demixing.rst:53
+msgid "**Écart médian / P90 (Hz)**"
+msgstr ""
+
+#: ../../demixing.rst:54
+msgid "Écart absolu des pics entre les pistes, calculé fenêtre par fenêtre. La médiane et le P90 sont respectivement les 50ᵉ et 90ᵉ percentiles de ces écarts. Un P90 élevé révèle des désaccords que la médiane peut masquer."
+msgstr ""
+
+#: ../../demixing.rst:56
+msgid "**Écart de niveau (dB)**"
+msgstr ""
+
+#: ../../demixing.rst:57
+msgid "Énergie totale de l’estimation rapportée à celle de la référence. Une valeur négative indique une estimation plus faible, et zéro un niveau identique."
+msgstr ""
+
+#: ../../demixing.rst:59
+msgid "**Fenêtres**"
+msgstr ""
+
+#: ../../demixing.rst:60
+msgid "Nombre de fenêtres comparées sur le nombre de fenêtres actives dans la référence. Le numérateur compte les fenêtres où les deux pistes franchissent le seuil d’activité."
+msgstr ""
+
+#: ../../demixing.rst:62
+msgid "Les spectres sont calculés par FFT sur des fenêtres de Hann de 8192 échantillons, avec un recouvrement de 50 %. La composante continue est exclue. Le spectre moyen est calculé pendant l’activité de la référence et affiché en dB relatifs à son propre pic. Les écarts temporels sont calculés quand les deux pistes dépassent un seuil à −35 dB du maximum d’énergie par fenêtre de la référence."
+msgstr ""
+
+#: ../../demixing.rst:68
+msgid "Résultats"
+msgstr ""
+
+#: ../../generated/demix_results.rst:5
+msgid "Morceau"
+msgstr ""
+
+#: ../../generated/demix_results.rst:6
+msgid "Piste"
+msgstr ""
+
+#: ../../generated/demix_results.rst:7
+msgid "SI-SDR (dB)"
+msgstr ""
+
+#: ../../generated/demix_results.rst:8
+msgid "SI-SDR A (dB)"
+msgstr ""
+
+#: ../../generated/demix_results.rst:9
+msgid "Pic moyen (Hz)"
+msgstr ""
+
+#: ../../generated/demix_results.rst:10
+msgid "Centroïde (Hz)"
+msgstr ""
+
+#: ../../generated/demix_results.rst:11
+msgid "Écart médian (Hz)"
+msgstr ""
+
+#: ../../generated/demix_results.rst:12
+msgid "P90 (Hz)"
+msgstr ""
+
+#: ../../generated/demix_results.rst:13
+msgid "Écart de niveau (dB)"
+msgstr ""
+
+#: ../../generated/demix_results.rst:14
+msgid "Fenêtres"
+msgstr ""
+
+#: ../../generated/demix_results.rst ../../generated/demix_results.rst:15
+#: ../../generated/demix_results.rst:25
+msgid "Coin of the Realm"
+msgstr ""
+
+#: ../../generated/demix_results.rst ../../generated/demix_results.rst:16
+#: ../../generated/demix_results.rst:36
+msgid "Voix"
+msgstr ""
+
+#: ../../generated/demix_results.rst:17
+msgid "11.4"
+msgstr ""
+
+#: ../../generated/demix_results.rst:18
+msgid "12.9"
+msgstr ""
+
+#: ../../generated/demix_results.rst:19
+msgid "287.1 → 287.1"
+msgstr ""
+
+#: ../../generated/demix_results.rst:20
+msgid "313 → 313"
+msgstr ""
+
+#: ../../generated/demix_results.rst:21 ../../generated/demix_results.rst:31
+#: ../../generated/demix_results.rst:32 ../../generated/demix_results.rst:41
+#: ../../generated/demix_results.rst:51 ../../generated/demix_results.rst:52
+msgid "0.0"
+msgstr ""
+
+#: ../../generated/demix_results.rst:22
+msgid "125.4"
+msgstr ""
+
+#: ../../generated/demix_results.rst:23 ../../generated/demix_results.rst:33
+#: ../../generated/demix_results.rst:43 ../../generated/demix_results.rst:53
+msgid "-0.2"
+msgstr ""
+
+#: ../../generated/demix_results.rst:24
+msgid "77/79"
+msgstr ""
+
+#: ../../generated/demix_results.rst ../../generated/demix_results.rst:26
+#: ../../generated/demix_results.rst:46
+msgid "Accompagnement"
+msgstr ""
+
+#: ../../generated/demix_results.rst:27
+msgid "15.0"
+msgstr ""
+
+#: ../../generated/demix_results.rst:28
+msgid "15.5"
+msgstr ""
+
+#: ../../generated/demix_results.rst:29
+msgid "222.7 → 222.7"
+msgstr ""
+
+#: ../../generated/demix_results.rst:30
+msgid "258 → 258"
+msgstr ""
+
+#: ../../generated/demix_results.rst:34 ../../generated/demix_results.rst:54
+msgid "233/233"
+msgstr ""
+
+#: ../../generated/demix_results.rst ../../generated/demix_results.rst:35
+#: ../../generated/demix_results.rst:45
+msgid "Midnight Serving Suggestion"
+msgstr ""
+
+#: ../../generated/demix_results.rst:37
+msgid "11.7"
+msgstr ""
+
+#: ../../generated/demix_results.rst:38
+msgid "10.5"
+msgstr ""
+
+#: ../../generated/demix_results.rst:39
+msgid "181.6 → 181.6"
+msgstr ""
+
+#: ../../generated/demix_results.rst:40
+msgid "302 → 298"
+msgstr ""
+
+#: ../../generated/demix_results.rst:42
+msgid "120.1"
+msgstr ""
+
+#: ../../generated/demix_results.rst:44
+msgid "206/207"
+msgstr ""
+
+#: ../../generated/demix_results.rst:47
+msgid "13.1"
+msgstr ""
+
+#: ../../generated/demix_results.rst:48
+msgid "12.1"
+msgstr ""
+
+#: ../../generated/demix_results.rst:49
+msgid "64.5 → 64.5"
+msgstr ""
+
+#: ../../generated/demix_results.rst:50
+msgid "313 → 311"
+msgstr ""
+
+#: ../../demixing.rst:73
+msgid "Conclusion"
+msgstr ""
+
+#: ../../demixing.rst:75
+msgid "Le tableau et les courbes temporelles permettent de vérifier si le démixage préserve le niveau et les fréquences dominantes des deux pistes. Une différence entre les SI-SDR classique et pondéré A indique que le gain relatif de fidélité dépend de la fréquence."
+msgstr ""
+
+#: ../../demixing.rst:78
+msgid "La séparation voix et accompagnement fournit une base pour le premier traitement de Synesthesia. Il reste à vérifier sur des morceaux variés comment les fuites affectent les caractéristiques retenues et les animations. L’évaluation du futur second traitement devra aussi mesurer sa capacité à retrouver les sources présentes sans liste d’instruments fournie."
+msgstr ""
+
+#: ../../demixing.rst:83
+msgid "Références bibliographiques"
+msgstr ""

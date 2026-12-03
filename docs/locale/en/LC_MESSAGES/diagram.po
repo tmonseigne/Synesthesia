@@ -1,0 +1,30 @@
+# Translations template for PROJECT.
+# Copyright (C) 2026 ORGANIZATION
+# This file is distributed under the same license as the PROJECT project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PROJECT VERSION\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-12-03 15:13+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: Thibaut <monseignethibaut@gmail.com>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../diagram.rst:2
+msgid "Diagrammes de classes"
+msgstr "Class diagrams"
+
+#: ../../diagram.rst:4
+msgid "Le diagramme présente les classes publiques de Synesthesia et leurs relations."
+msgstr "The diagram shows the public classes in Synesthesia and their relationships."
+
+#: ../../diagram.rst:6
+msgid "Classes publiques de Synesthesia"
+msgstr "Synesthesia public classes"

@@ -43,6 +43,7 @@ documentation = [
 	"sphinx-design",
 	"sphinx-rtd-theme",
 	"sphinx-qt-documentation",
+	"pylint", # Fournit Pyreverse pour les diagrammes de classes
 	"ansi2html", # Utile pour transformer les rapports
 	"sphinx-intl"  # Outil de traduction pour Sphinx
 ]

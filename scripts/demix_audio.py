@@ -51,6 +51,7 @@ def parse_arguments() -> tuple[argparse.ArgumentParser, argparse.Namespace]:
 	parser.add_argument("--references", type=Path, help="Directory containing aligned MP3 references named after the output stems.")
 	parser.add_argument("--models-dir", type=Path, default=ROOT / "_output/demixing_local", help="Directory with htdemucs/ and optional packages/.")
 	parser.add_argument("--output", type=Path, help="Output directory for WAV tracks, spectra and metrics.json.")
+	parser.add_argument("--english-plots", action="store_true", help="Also export English versions of the spectrum plots.")
 	parser.add_argument("--device", default="auto", help="PyTorch device (default: auto, CUDA if available, otherwise CPU).")
 	parser.add_argument("--threads", type=int, default=8, help="Number of PyTorch CPU threads (default: 8).")
 	args = parser.parse_args()
@@ -201,8 +202,26 @@ def compare_stem(reference: NDArray[np.float64], estimate: NDArray[np.float64], 
 
 
 # --------------------------------------------------
+def translate_spectrum_plot(figure: go.Figure):
+	"""
+	Remplace en place les titres, les axes et les légendes du graphique par leurs libellés anglais.
+
+	:param figure: Comparaison spectrale à deux panneaux produite par :func:`compare_stem`.
+	"""
+	figure.layout.annotations[0].text = "Mean spectrum during reference activity"
+	figure.layout.annotations[1].text = "Spectral peak over time"
+	figure.update_xaxes(title_text="Frequency (Hz)", row=1, col=1)
+	figure.update_yaxes(title_text="dB relative to peak", row=1, col=1)
+	figure.update_xaxes(title_text="Time (s)", row=2, col=1)
+	figure.update_yaxes(title_text="Frequency (Hz)", row=2, col=1)
+	for french, english in (("Référence", "Reference"), ("Estimation", "Estimate")):
+		figure.update_traces(name=english, legendgroup=english, selector={"name": french})
+
+
+# --------------------------------------------------
 def write_artifacts(
 		output: Path, audio: Path, mixture: NDArray[np.float64], stems: dict[str, NDArray[np.float64]], references: Path | None, sample_rate: int,
+		*, english_plots: bool = False,
 		) -> None:
 	"""
 	Exporte séparément les pistes WAV, les graphiques et les mesures de comparaison.
@@ -213,6 +232,7 @@ def write_artifacts(
 	:param stems: Estimations à la fréquence et au format du mélange.
 	:param references: Dossier facultatif des références MP3 alignées.
 	:param sample_rate: Fréquence du mélange, en hertz.
+	:param english_plots: Ajoute une version en anglais de chaque graphique.
 	"""
 	if references is not None and output.resolve() == references.resolve():
 		raise ValueError("Output and reference directories must be different.")
@@ -232,7 +252,11 @@ def write_artifacts(
 		if reference is None or reference.shape != estimate.shape or len(reference) < 2: continue
 		sf.write(output / f"reference_{name}.wav", reference, sample_rate, subtype="FLOAT")
 		figure, comparison = compare_stem(reference, estimate, sample_rate)
-		figure.write_html(output / f"spectrum_{name}.html", include_plotlyjs="directory", config={"responsive": True})
+		plot_path = output / f"spectrum_{name}.html"
+		figure.write_html(plot_path, include_plotlyjs="directory", config={"responsive": True})
+		if english_plots:
+			translate_spectrum_plot(figure)
+			figure.write_html(plot_path.with_suffix(".en.html"), include_plotlyjs="directory", config={"responsive": True})
 		scores = (compute_si_sdr(reference, estimate), compute_si_sdr(reference, estimate, a_weighted_rate=sample_rate))
 		# Le format JSON représente les scores infinis par une chaîne et les mesures indéfinies par null.
 		si_sdr, weighted_si_sdr = (score if score is None or np.isfinite(score) else str(score) for score in scores)
@@ -255,7 +279,7 @@ def main() -> None:
 		local = args.models_dir / "htdemucs"
 		demixer = AudioDemixer.for_vocals(device=args.device, model_directory=local if local.is_dir() else None)
 		stems = demixer.separate(mixture, rate)
-		write_artifacts(args.output, args.audio, mixture, stems, args.references, rate)
+		write_artifacts(args.output, args.audio, mixture, stems, args.references, rate, english_plots=args.english_plots)
 	except (OSError, ValueError, ImportError, RuntimeError) as error:
 		parser.error(str(error))
 	print(f"Stems ({len(stems)}): {', '.join(stems)}")

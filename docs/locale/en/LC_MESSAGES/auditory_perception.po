@@ -1,0 +1,64 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, Thibaut Monseigne
+# This file is distributed under the same license as the Synesthesia package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Synesthesia \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-02 21:05+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: Thibaut <monseignethibaut@gmail.com>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../auditory_perception.rst:2
+msgid "Perception auditive"
+msgstr ""
+
+#: ../../auditory_perception.rst:5
+msgid "Sensibilité selon la fréquence"
+msgstr ""
+
+#: ../../auditory_perception.rst:7
+msgid "En ordre de grandeur, l’audition humaine couvre environ 20 Hz à 20 kHz chez une personne jeune avec une audition normale. Le seuil dépend de la fréquence, du niveau, de la durée du son et de la personne. L’oreille est particulièrement sensible autour de quelques kilohertz, notamment près de 3 kHz où l’oreille externe contribue à amplifier le signal :cite:p:`hearing-purves_neuroscience_2001`."
+msgstr ""
+
+#: ../../auditory_perception.rst:11
+msgid "Les courbes isosoniques ISO 226 décrivent les niveaux de pression nécessaires pour que des sons purs stationnaires soient perçus comme également forts :cite:p:`hearing-iso_equal-loudness_2023`. Leur forme change avec le niveau d’écoute. Dans un mélange musical, un son peut aussi relever le seuil de détection d’un autre son par masquage :cite:p:`hearing-oxenham_how_2018`."
+msgstr ""
+
+#: ../../auditory_perception.rst:16
+msgid "Courbe utilisée pour le score"
+msgstr ""
+
+#: ../../auditory_perception.rst:18
+msgid "La :doc:`comparaison des pistes démixées <demixing>` emploie la pondération A de l’IEC 61672-1 comme première approximation fréquentielle :cite:p:`hearing-iec_sound-level_2013`. Le graphique affiche le gain de la courbe en dB, par rapport à 1 kHz, sur la plage indicative de 20 Hz à 20 kHz. Le survol indique aussi le coefficient linéaire qui multiplie l’énergie à la fréquence correspondante. Il s’agit d’une courbe fixe de pondération pour sonomètre. Ce modèle laisse de côté le niveau d’écoute, le masquage et les différences entre auditeurs."
+msgstr ""
+
+#: ../../auditory_perception.rst:24
+msgid "L’asymétrie du tracé vient de la réponse du filtre A, qui atténue davantage à 20 Hz qu’à 20 kHz. Lors d’un balayage à niveau donné, un aigu peut sembler disparaître brusquement dès que son niveau passe sous le seuil d’audition à cette fréquence. La fréquence de cette disparition varie selon l’auditeur et le niveau du son."
+msgstr ""
+
+#: ../../auditory_perception.rst:32
+msgid "Si le gain d’amplitude est :math:`A(f)`, le poids appliqué à l’énergie est :math:`A(f)^2`. Le SI-SDR pondéré A utilise ces poids pour ajuster le gain entre référence et estimation, puis pour comparer l’énergie de leur composante commune à celle du résidu."
+msgstr ""
+
+#: ../../auditory_perception.rst:36
+msgid "Conséquences pour Synesthesia"
+msgstr ""
+
+#: ../../auditory_perception.rst:38
+msgid "La même courbe peut également servir à calculer une énergie pondérée par fréquence, :math:`A(f)^2 P(f)`, où :math:`P(f)` est la puissance spectrale mesurée. Pour choisir un seuil de visualisation, il faudra préciser ce qu’il doit prédire, par exemple la détection d’une attaque ou d’une piste faible dans l’accompagnement. Un seuil issu d’un score global de ressemblance demande une validation distincte sur des événements et des conditions d’écoute identifiés."
+msgstr ""
+
+#: ../../auditory_perception.rst:43
+msgid "Références bibliographiques"
+msgstr ""

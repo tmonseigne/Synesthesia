@@ -54,7 +54,9 @@ Il vise à transformer des caractéristiques d'un signal musical en une représe
    license
    specification
    samples
+   analysis/audio_analysis
    glossary
+   diagram
    api/synesthesia
    todo
    tests

@@ -4,9 +4,13 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: Synesthesia 0.0.1\n"
-"POT-Creation-Date: 2026-09-25 17:46+0200\n"
+"Project-Id-Version: PROJECT VERSION\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-12-02 21:05+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: Thibaut <monseignethibaut@gmail.com>\n"
 "Language: en\n"
+"Language-Team: en <LL@li.org>\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -215,229 +219,237 @@ msgid "Valeur quadratique moyenne utilisée ici comme mesure de l'énergie ou du
 msgstr "The root mean square value, used here as a measure of an audio signal's energy or level. For :math:`N` samples :math:`x_n`, :math:`RMS = \\sqrt{\\frac{1}{N}\\sum_{n=1}^{N} x_n^2}`. It does not directly represent the listener's perceived loudness."
 
 #: ../../glossary.rst:86
+msgid "SI-SDR"
+msgstr ""
+
+#: ../../glossary.rst:88
+msgid "*Scale-Invariant Signal-to-Distortion Ratio*, ou rapport signal sur distorsion invariant au gain. Ce score de séparation audio compare l’énergie de la partie d’une estimation qui correspond à la piste de référence à celle du résidu, après ajustement d’un gain global. Il s’exprime en décibels et augmente lorsque le résidu diminue relativement au signal de référence ajusté."
+msgstr "Scale-Invariant Signal-to-Distortion Ratio. This source separation score compares the energy of the part of an estimate that matches the reference track with that of the residual, after fitting a global gain. It is expressed in decibels and increases as the residual decreases relative to the scaled reference signal."
+
+#: ../../glossary.rst:91
 msgid "Sonie"
 msgstr "Loudness"
 
-#: ../../glossary.rst:88
+#: ../../glossary.rst:93
 msgid "Intensité sonore telle qu'elle est perçue par l'être humain. Elle dépend notamment du niveau acoustique, du contenu fréquentiel et de la durée ; elle ne doit pas être assimilée directement à l'amplitude ou à l'énergie RMS du signal numérique."
 msgstr "Sound intensity as perceived by humans. It depends in particular on acoustic level, frequency content and duration; it must not be directly equated with the amplitude or RMS energy of the digital signal."
 
-#: ../../glossary.rst:89
+#: ../../glossary.rst:94
 msgid "Spectre"
 msgstr "Spectrum"
 
-#: ../../glossary.rst:91
+#: ../../glossary.rst:96
 msgid "Représentation de la répartition d'un signal selon les fréquences. Il est généralement obtenu sur une fenêtre temporelle à l'aide d'une transformée de Fourier et sert de base au calcul de nombreux descripteurs audio."
 msgstr "A representation of a signal's distribution across frequencies. It is usually obtained over a time window using a Fourier transform and provides the basis for calculating many audio descriptors."
 
-#: ../../glossary.rst:92
+#: ../../glossary.rst:97
 msgid "Transformée de Fourier"
 msgstr "Fourier transform"
 
-#: ../../glossary.rst:94
+#: ../../glossary.rst:99
 msgid "Transformation mathématique décomposant un signal en composantes fréquentielles. Pour un signal numérique fini, on utilise généralement la transformée de Fourier discrète, souvent calculée efficacement au moyen d'une FFT."
 msgstr "A mathematical transformation that decomposes a signal into frequency components. For a finite digital signal, the discrete Fourier transform is generally used, often computed efficiently through an FFT."
 
-#: ../../glossary.rst:97
+#: ../../glossary.rst:102
 msgid "Acoustique et musique"
 msgstr "Acoustics and music"
 
-#: ../../glossary.rst:101
+#: ../../glossary.rst:106
 msgid "Classe de hauteur"
 msgstr "Pitch class"
 
-#: ../../glossary.rst:103
+#: ../../glossary.rst:108
 msgid "Regroupement de toutes les notes séparées par un nombre entier d'octaves et portant le même nom musical, par exemple tous les Do. Elle décrit la position cyclique d'une note dans l'octave indépendamment de son registre."
 msgstr "A grouping of all notes separated by an integer number of octaves and sharing the same musical name, such as all C notes. It describes a note's cyclic position within the octave independently of its register."
 
-#: ../../glossary.rst:104
+#: ../../glossary.rst:109
 msgid "Consonance"
 msgstr ""
 
-#: ../../glossary.rst:106
+#: ../../glossary.rst:111
 msgid "Propriété perceptive ou musicale décrivant généralement une combinaison de sons perçue comme relativement stable ou harmonieuse dans un contexte donné. Elle dépend des intervalles, du timbre, du contexte musical et de facteurs culturels et ne constitue pas une grandeur acoustique unique."
 msgstr "A perceptual or musical property that generally describes a combination of sounds perceived as relatively stable or harmonious in a given context. It depends on intervals, timbre, musical context and cultural factors, and is not a single acoustic quantity."
 
-#: ../../glossary.rst:107
+#: ../../glossary.rst:112
 msgid "Hauteur tonale"
 msgstr "Pitch"
 
-#: ../../glossary.rst:109
+#: ../../glossary.rst:114
 msgid "Perception permettant d'ordonner approximativement les sons du grave vers l'aigu. Elle est liée à la fréquence fondamentale pour de nombreux sons périodiques, mais constitue une propriété perceptive et non une simple mesure de fréquence."
 msgstr "The perception that allows sounds to be approximately ordered from low to high. It is related to fundamental frequency for many periodic sounds, but is a perceptual property rather than a simple frequency measurement."
 
-#: ../../glossary.rst:110
+#: ../../glossary.rst:115
 msgid "Mode majeur / mineur"
 msgstr "Major / minor mode"
 
-#: ../../glossary.rst:112
+#: ../../glossary.rst:117
 msgid "Organisation tonale reposant sur des relations d'intervalles caractéristiques autour d'une tonique. Les modes majeur et mineur peuvent influencer des jugements perceptifs ou émotionnels, mais ne suffisent pas à déterminer à eux seuls l'émotion d'un morceau ou une palette de couleurs."
 msgstr "Tonal organization based on characteristic interval relationships around a tonic. Major and minor modes can influence perceptual or emotional judgments, but alone are insufficient to determine a piece's emotion or a color palette."
 
-#: ../../glossary.rst:113
+#: ../../glossary.rst:118
 msgid "Polyphonie"
 msgstr "Polyphony"
 
-#: ../../glossary.rst:115
+#: ../../glossary.rst:120
 msgid "Présence simultanée de plusieurs notes ou voix musicales. Un signal polyphonique rend notamment l'estimation d'une hauteur fondamentale unique plus difficile qu'avec un son monophonique isolé."
 msgstr "The simultaneous presence of several musical notes or voices. In particular, a polyphonic signal makes estimating a single fundamental pitch more difficult than for an isolated monophonic sound."
 
-#: ../../glossary.rst:116
+#: ../../glossary.rst:121
 msgid "Tempo"
 msgstr ""
 
-#: ../../glossary.rst:118
+#: ../../glossary.rst:123
 msgid "Vitesse d'organisation temporelle de la musique, généralement exprimée en battements par minute (BPM). Son estimation automatique à partir d'un signal complexe est un problème distinct de la simple détection d'attaques."
 msgstr "The speed of music's temporal organization, generally expressed in beats per minute (BPM). Automatic estimation from a complex signal is a distinct problem from simple onset detection."
 
-#: ../../glossary.rst:119
+#: ../../glossary.rst:124
 msgid "Timbre"
 msgstr ""
 
-#: ../../glossary.rst:121
+#: ../../glossary.rst:126
 msgid "Ensemble des propriétés perceptives permettant notamment de distinguer deux sons de même hauteur et de même niveau produits par des sources différentes. Il dépend de caractéristiques spectrales et temporelles et ne se réduit pas à un descripteur unique tel que les MFCC ou le centroïde spectral."
 msgstr "The perceptual properties that allow sounds of the same pitch and level produced by different sources to be distinguished. Timbre depends on spectral and temporal characteristics and cannot be reduced to a single descriptor such as MFCCs or the spectral centroid."
 
-#: ../../glossary.rst:124
+#: ../../glossary.rst:129
 msgid "Colorimétrie et rendu visuel"
 msgstr "Colorimetry and visual rendering"
 
-#: ../../glossary.rst:128
+#: ../../glossary.rst:133
 msgid "Calibration"
 msgstr ""
 
-#: ../../glossary.rst:130
+#: ../../glossary.rst:135
 msgid "Procédure consistant à mesurer et régler un dispositif par rapport à une référence connue. Pour un écran, elle vise notamment à maîtriser la luminance et la reproduction des couleurs afin que les stimuli affichés soient comparables entre mesures ou dispositifs."
 msgstr "A procedure that measures and adjusts a device against a known reference. For a display, it aims in particular to control luminance and color reproduction so that displayed stimuli can be compared across measurements or devices."
 
-#: ../../glossary.rst:131
+#: ../../glossary.rst:136
 msgid "Chroma"
 msgstr ""
 
-#: ../../glossary.rst:133
+#: ../../glossary.rst:138
 msgid "En colorimétrie, attribut décrivant l'intensité ou la saturation apparente d'une couleur indépendamment, autant que possible, de sa clarté. Dans le cahier des charges, ce terme désigne une dimension colorimétrique et ne doit pas être confondu avec les descripteurs musicaux appelés *chroma*."
 msgstr "In colorimetry, an attribute describing a color's intensity or apparent saturation as independently as possible of its lightness. In the specification, this term denotes a colorimetric dimension and must not be confused with musical descriptors called *chroma*."
 
-#: ../../glossary.rst:134
+#: ../../glossary.rst:139
 msgid "CIELUV"
 msgstr ""
 
-#: ../../glossary.rst:136
+#: ../../glossary.rst:141
 msgid "Espace colorimétrique défini par la CIE afin de représenter les couleurs de manière plus proche de leurs différences perceptives que l'espace RGB. Il permet notamment de calculer des distances entre couleurs, sous réserve d'utiliser une conversion et des conditions de référence définies."
 msgstr "A color space defined by the CIE to represent colors more closely to their perceptual differences than RGB. In particular, it allows distances between colors to be calculated, provided a defined conversion and reference conditions are used."
 
-#: ../../glossary.rst:137
+#: ../../glossary.rst:142
 msgid "Gamut"
 msgstr ""
 
-#: ../../glossary.rst:139
+#: ../../glossary.rst:144
 msgid "Ensemble des couleurs qu'un dispositif ou un espace colorimétrique est capable de représenter. Une couleur située hors du gamut d'un écran ne peut pas y être reproduite exactement."
 msgstr "The set of colors that a device or color space can represent. A color outside a display's gamut cannot be reproduced exactly on that display."
 
-#: ../../glossary.rst:140
+#: ../../glossary.rst:145
 msgid "Palette"
 msgstr ""
 
-#: ../../glossary.rst:142
+#: ../../glossary.rst:147
 msgid "Ensemble organisé de couleurs utilisables par le moteur de rendu. Dans Synesthesia, une palette peut être proposée par défaut ou définie dans un profil personnel ; elle ne représente pas nécessairement une correspondance perceptive universelle."
 msgstr "An organized set of colors available to the rendering engine. In Synesthesia, a palette may be provided by default or defined in a personal profile; it does not necessarily represent a universal perceptual correspondence."
 
-#: ../../glossary.rst:145
+#: ../../glossary.rst:150
 msgid "Modélisation, synchronisation et représentation"
 msgstr "Modeling, synchronization and representation"
 
-#: ../../glossary.rst:149
+#: ../../glossary.rst:154
 msgid "Courbe de transfert"
 msgstr "Transfer curve"
 
-#: ../../glossary.rst:151
+#: ../../glossary.rst:156
 msgid "Fonction transformant une mesure d'entrée en un paramètre de sortie. Dans Synesthesia, elle peut par exemple convertir une énergie audio normalisée en taille, luminosité ou vitesse d'un élément visuel, avec une relation linéaire ou non linéaire."
 msgstr "A function that transforms an input measurement into an output parameter. In Synesthesia, it may, for example, convert normalized audio energy into a visual element's size, brightness or speed, through a linear or nonlinear relationship."
 
-#: ../../glossary.rst:152
+#: ../../glossary.rst:157
 msgid "Horodatage"
 msgstr "Timestamping"
 
-#: ../../glossary.rst:154
+#: ../../glossary.rst:159
 msgid "Association d'une donnée ou d'un événement à un instant précis. Dans Synesthesia, les mesures audio et les états visuels sont horodatés afin de conserver leur synchronisation pendant la lecture et l'export."
 msgstr "Associating data or an event with a precise instant. In Synesthesia, audio measurements and visual states are timestamped to maintain synchronization during playback and export."
 
-#: ../../glossary.rst:155
+#: ../../glossary.rst:160
 msgid "Latence audio-visuelle"
 msgstr "Audiovisual latency"
 
-#: ../../glossary.rst:157
+#: ../../glossary.rst:162
 msgid "Décalage temporel entre un événement audio et sa conséquence visuelle affichée. Elle résulte de l'acquisition ou du décodage, de la taille des blocs, de l'analyse DSP, de la planification des tâches et du rendu ; elle doit donc être mesurée de bout en bout."
 msgstr "The time offset between an audio event and its displayed visual consequence. It results from acquisition or decoding, block size, DSP analysis, task scheduling and rendering; it must therefore be measured end to end."
 
-#: ../../glossary.rst:158
+#: ../../glossary.rst:163
 msgid "Profil de correspondance"
 msgstr "Mapping profile"
 
-#: ../../glossary.rst:160
+#: ../../glossary.rst:165
 msgid "Ensemble versionné de règles et de paramètres transformant les mesures audio en attributs visuels. Il peut contenir des plages, seuils, courbes de transfert, palettes et autres réglages nécessaires pour reproduire un rendu."
 msgstr "A versioned set of rules and parameters that transform audio measurements into visual attributes. It may contain ranges, thresholds, transfer curves, palettes and other settings needed to reproduce a rendering."
 
-#: ../../glossary.rst:161
+#: ../../glossary.rst:166
 msgid "Sémantique"
 msgstr "Semantics"
 
-#: ../../glossary.rst:163
+#: ../../glossary.rst:168
 msgid "Ensemble du sens attribué à une information ou à une représentation. Dans le cahier des charges, conserver la même sémantique de mesures signifie que les mêmes grandeurs, unités, conventions et significations sont utilisées en pré-analyse et en traitement direct."
 msgstr "The meaning assigned to information or a representation. In the specification, retaining the same measurement semantics means using the same quantities, units, conventions and meanings in pre-analysis and live processing."
 
-#: ../../glossary.rst:166
+#: ../../glossary.rst:171
 msgid "Statistiques et méthodologie scientifique"
 msgstr "Statistics and scientific methodology"
 
-#: ../../glossary.rst:170
+#: ../../glossary.rst:175
 msgid "Comparaisons multiples"
 msgstr "Multiple comparisons"
 
-#: ../../glossary.rst:172
+#: ../../glossary.rst:177
 msgid "Situation statistique dans laquelle plusieurs hypothèses sont testées simultanément. La multiplication des tests augmente le risque d'obtenir au moins un résultat significatif par hasard et peut nécessiter une correction statistique adaptée."
 msgstr "A statistical situation in which several hypotheses are tested simultaneously. Increasing the number of tests increases the risk of obtaining at least one significant result by chance and may require an appropriate statistical correction."
 
-#: ../../glossary.rst:173
+#: ../../glossary.rst:178
 msgid "Médiation"
 msgstr "Mediation"
 
-#: ../../glossary.rst:175
+#: ../../glossary.rst:180
 msgid "Hypothèse selon laquelle la relation entre deux variables passe en partie par une troisième variable. Dans les études musique-couleur citées, l'émotion peut par exemple être étudiée comme intermédiaire entre certaines caractéristiques musicales et les couleurs choisies."
 msgstr "The hypothesis that the relationship between two variables partly operates through a third variable. In the cited music-color studies, emotion may, for example, be examined as an intermediary between musical characteristics and chosen colors."
 
-#: ../../glossary.rst:176
+#: ../../glossary.rst:181
 msgid "Réplication"
 msgstr "Replication"
 
-#: ../../glossary.rst:178
+#: ../../glossary.rst:183
 msgid "Réalisation d'une nouvelle étude visant à vérifier si un résultat scientifique peut être retrouvé avec de nouvelles données et, selon le protocole, dans des conditions identiques ou proches."
 msgstr "Conducting a new study to check whether a scientific result can be reproduced with new data and, depending on the protocol, under identical or similar conditions."
 
-#: ../../glossary.rst:181
+#: ../../glossary.rst:186
 msgid "Logiciel, formats et licences"
 msgstr "Software, formats and licenses"
 
-#: ../../glossary.rst:185
+#: ../../glossary.rst:190
 msgid "AGPLv3 (GNU Affero General Public License version 3)"
 msgstr ""
 
-#: ../../glossary.rst:187
+#: ../../glossary.rst:192
 msgid "Licence libre de type *copyleft* imposant notamment de fournir le code source correspondant lors de la redistribution d'une version couverte. Elle étend cette obligation aux versions modifiées utilisées pour fournir un service à des utilisateurs par l'intermédiaire d'un réseau."
 msgstr "A free *copyleft* license requiring, in particular, that corresponding source code be provided when a covered version is redistributed. It extends this obligation to modified versions used to provide a service to users over a network."
 
-#: ../../glossary.rst:188
+#: ../../glossary.rst:193
 msgid "Codec"
 msgstr ""
 
-#: ../../glossary.rst:190
+#: ../../glossary.rst:195
 msgid "Procédé ou logiciel assurant l'encodage et le décodage d'un flux numérique, par exemple audio ou vidéo. Un codec peut appliquer une compression avec ou sans perte et se distingue du conteneur qui organise les différents flux d'un fichier multimédia."
 msgstr "A method or software that encodes and decodes a digital stream, such as audio or video. A codec may apply lossy or lossless compression and differs from the container that organizes the various streams within a multimedia file."
 
-#: ../../glossary.rst:191
+#: ../../glossary.rst:196
 msgid "Copyleft"
 msgstr ""
 
-#: ../../glossary.rst:193
+#: ../../glossary.rst:198
 msgid "Principe de licence libre imposant que certaines redistributions ou œuvres dérivées conservent les libertés accordées par la licence d'origine. Les obligations exactes dépendent de la licence concernée."
 msgstr "A free licensing principle requiring certain redistributions or derivative works to preserve the freedoms granted by the original license. The exact obligations depend on the license concerned."

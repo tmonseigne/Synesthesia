@@ -1,0 +1,87 @@
+# Copyright (C) 2026, Thibaut Monseigne
+# This file is distributed under the same license as the Synesthesia package.
+msgid ""
+msgstr ""
+"Project-Id-Version: PROJECT VERSION\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-12-03 15:13+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: Thibaut <monseignethibaut@gmail.com>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../api/synesthesia.Analysis.AudioDemixer.rst:2
+msgid "AudioDemixer"
+msgstr ""
+
+#: of synesthesia.Analysis.AudioDemixer.AudioDemixer:1
+msgid "Réutilise un moteur de démixage pour des mélanges mono ou stéréo."
+msgstr "Reuses a source separation backend for mono or stereo mixes."
+
+#: of synesthesia.Analysis.AudioDemixer.AudioDemixer:3
+msgid "Les moteurs sont importés à la création du démixeur correspondant. Le rééchantillonnage utilise SciPy lorsque la fréquence d'entrée diffère de celle du modèle."
+msgstr "Backends are imported when their demixer is created. Resampling uses SciPy when the input and model sample rates differ."
+
+#: ../../api/synesthesia.Analysis.AudioDemixer.rst of
+#: synesthesia.Analysis.AudioDemixer.AudioDemixer
+msgid "Paramètres"
+msgstr "Parameters"
+
+#: ../../api/synesthesia.Analysis.AudioDemixer.rst:9
+msgid "Méthodes"
+msgstr "Methods"
+
+#: ../../api/synesthesia.Analysis.AudioDemixer.rst:12
+msgid "Divers"
+msgstr "Miscellaneous"
+
+#: of synesthesia.Analysis.AudioDemixer.AudioDemixer.for_vocals:1
+msgid "Charge HTDemucs pour séparer la voix et l'accompagnement."
+msgstr "Loads HTDemucs to separate vocals and accompaniment."
+
+#: of synesthesia.Analysis.AudioDemixer.AudioDemixer.for_vocals:3
+msgid "Périphérique PyTorch utilisé par le moteur. ``auto`` sélectionne CUDA si disponible, sinon le CPU."
+msgstr "PyTorch device used by the backend. ``auto`` selects CUDA if available and CPU otherwise."
+
+#: of synesthesia.Analysis.AudioDemixer.AudioDemixer.for_vocals:4
+msgid "Dossier facultatif contenant les poids HTDemucs officiels vérifiés, ``955717e8-8726e21a.th``."
+msgstr "Optional directory containing the verified official HTDemucs weights, ``955717e8-8726e21a.th``."
+
+#: ../../api/synesthesia.Analysis.AudioDemixer.rst
+msgid "Renvoie"
+msgstr "Returns"
+
+#: of synesthesia.Analysis.AudioDemixer.AudioDemixer.for_vocals:5
+msgid "Démixeur voix et accompagnement."
+msgstr "Vocal and accompaniment separator."
+
+#: ../../api/synesthesia.Analysis.AudioDemixer.rst
+msgid "Type renvoyé"
+msgstr "Return type"
+
+#: of synesthesia.Analysis.AudioDemixer.AudioDemixer.separate:1
+msgid "Estime les sources à partir du seul mélange audio."
+msgstr "Estimates the sources from the audio mix alone."
+
+#: of synesthesia.Analysis.AudioDemixer.AudioDemixer.separate:3
+msgid "Signal fini de forme (échantillons, canaux), mono ou stéréo, avec au moins un échantillon."
+msgstr "Finite mono or stereo signal shaped (samples, channels), with at least one sample."
+
+#: of synesthesia.Analysis.AudioDemixer.AudioDemixer.separate:4
+msgid "Fréquence d'échantillonnage strictement positive du signal, en hertz."
+msgstr "Strictly positive signal sample rate, in hertz."
+
+#: of synesthesia.Analysis.AudioDemixer.AudioDemixer.separate:5
+msgid "Pistes estimées à la fréquence, à la longueur et au nombre de canaux du mélange."
+msgstr "Estimated tracks with the sample rate, length, and channel count of the mix."
+
+#: ../../api/synesthesia.Analysis.AudioDemixer.rst
+msgid "Lève"
+msgstr "Raises"
+
+#: of synesthesia.Analysis.AudioDemixer.AudioDemixer.separate:6
+msgid "Si le signal, sa fréquence ou les sorties du modèle sont invalides."
+msgstr "If the signal, its sample rate, or the model outputs are invalid."

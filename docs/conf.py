@@ -6,7 +6,7 @@ from __future__ import annotations
 import shutil
 import sys
 from pathlib import Path
-from typing import TYPE_CHECKING, Any
+from typing import Any, TYPE_CHECKING
 
 if TYPE_CHECKING:
 	from docutils.nodes import document
@@ -14,11 +14,7 @@ if TYPE_CHECKING:
 
 # ----- Commandes -------------------------------------------------------------
 # python -m pytest;
-# python ./docs/tools/pytest_json_to_rst.py ./reports/test_report.json ./docs/reports/test_report.rst;
-# cp ./reports/monitoring.html ./docs/reports/monitoring.html;
-# python.exe .\docs\tools\generate_api_files.py;
-# sphinx-build -b html -D language=fr docs docs/_build/html; sphinx-build -b html -D language=en docs docs/_build/html/en;
-# sphinx-build -b gettext docs/ docs/_build/gettext; sphinx-intl update -p docs/_build/gettext -d docs/locale -l en -w 0;
+# python docs/tools/generate_doc.py;
 
 
 # Ajout du chemin vers le dossier synesthesia
@@ -42,6 +38,7 @@ extensions = [
 		"sphinx.ext.todo",
 		"sphinx.ext.viewcode",
 		"sphinx.ext.graphviz",
+		"sphinx.ext.ifconfig",
 		"sphinx_copybutton",
 		"sphinxcontrib.bibtex",
 		"sphinxcontrib.jquery",
@@ -57,18 +54,18 @@ autodoc_typehints = "both"
 graphviz_output_format = "svg"
 
 intersphinx_mapping = {
-		"python":       ("https://docs.python.org/3", None),
-		"numpy":        ("https://numpy.org/doc/stable", None),
-		"plotly":       ("https://plotly.com/python-api-reference/", None),
-		"psutil":       ("https://psutil.readthedocs.io/en/stable/", None),
-		"pytest":       ("https://docs.pytest.org/en/latest/", None),
-		"pytest-cov":   ("https://pytest-cov.readthedocs.io/en/latest/", None),
-		"pytest-qt":    ("https://pytest-qt.readthedocs.io/en/latest/", None),
-		"sphinx":       ("https://www.sphinx-doc.org/en/master/", None),
+		"python":     ("https://docs.python.org/3", None),
+		"numpy":      ("https://numpy.org/doc/stable", None),
+		"plotly":     ("https://plotly.com/python-api-reference/", None),
+		"psutil":     ("https://psutil.readthedocs.io/en/stable/", None),
+		"pytest":     ("https://docs.pytest.org/en/latest/", None),
+		"pytest-cov": ("https://pytest-cov.readthedocs.io/en/latest/", None),
+		"pytest-qt":  ("https://pytest-qt.readthedocs.io/en/latest/", None),
+		"sphinx":     ("https://www.sphinx-doc.org/en/master/", None),
 		}
 
 templates_path = ["_templates"]
-exclude_patterns = ["_build", "Thumbs.db", ".DS_Store"]
+exclude_patterns = ["_build", "generated/demix_results.rst", "Thumbs.db", ".DS_Store"]
 
 # ----- Options de sortie HTML -----------------------------------------------
 
@@ -92,26 +89,7 @@ suppress_warnings = ["autosectionlabel.*"]
 # ----- Multilingue -----------------------------------------------------------
 locale_dirs = ["locale/"]
 gettext_compact = False
-
-
-# --------------------------------------------------
-def copy_dir(src: str | Path, dst: str | Path):
-	"""
-	Copie récursivement un dossier en conservant les fichiers existants non remplacés.
-
-	Si le dossier source est absent, aucune copie n’est effectuée.
-
-	:param src: Chemin du dossier source.
-	:param dst: Chemin du dossier destination.
-	"""
-	src, dst = Path(src), Path(dst)
-	if not src.exists(): return  # .				 Copie les fichiers si le dossier source existe
-	dst.mkdir(parents=True, exist_ok=True)  # .		 Crée le dossier de destination s'il n'existe pas
-	shutil.copytree(src, dst, dirs_exist_ok=True)  # Copie récursivement les fichiers du dossier source vers le dossier de destination.
-
-
-copy_dir("reports", "_build/html/reports")
-copy_dir("reports", "_build/html/en/reports")
+gettext_last_translator = "Thibaut <monseignethibaut@gmail.com>"
 
 default_language_code = "fr"
 
@@ -121,7 +99,7 @@ languages = [("Français", "fr"), ("English", "en")]
 # --------------------------------------------------
 def setup(app: Sphinx):
 	"""
-	Enregistre l’ajout des informations de langue au contexte HTML.
+	Enregistre le contexte multilingue et la copie des rapports de suivi.
 
 	:param app: Application Sphinx.
 	"""
@@ -143,3 +121,19 @@ def setup(app: Sphinx):
 		context["languages"] = languages
 
 	app.connect("html-page-context", _inject_context)
+	app.connect("build-finished", _copy_monitoring_reports)
+
+
+# --------------------------------------------------
+def _copy_monitoring_reports(app: Sphinx, exception: Exception | None) -> None:
+	"""
+	Copie les graphiques de suivi à côté des pages de rapport HTML.
+
+	:param app: Application Sphinx qui fournit les répertoires source et de sortie.
+	:param exception: Échec de la construction, le cas échéant.
+	"""
+	if exception is not None or app.builder.format != "html": return
+	for path in (Path(app.srcdir) / "reports").glob("monitoring*.html"):
+		destination = Path(app.outdir) / "reports"
+		destination.mkdir(parents=True, exist_ok=True)
+		shutil.copyfile(path, destination / path.name)

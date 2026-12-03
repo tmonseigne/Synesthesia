@@ -17,6 +17,7 @@ def main() -> None:
 	path = Path(__file__).resolve().parent
 	parser = argparse.ArgumentParser(description="Write an interactive plot of the A-weighting curve.")
 	parser.add_argument("--output", type=Path, default=path / "_output/a_weighting.html", help="Output HTML path.")
+	parser.add_argument("--english-plots", action="store_true", help="Also export the English version of the plot.")
 	args = parser.parse_args()
 
 	frequencies = np.geomspace(20, 20000, 501)
@@ -35,7 +36,12 @@ def main() -> None:
 	figure.update_yaxes(title_text="Gain relatif (dB)", range=[-55, 4], zeroline=False)
 	figure.update_layout(template="plotly_white", height=395, margin={"l": 60, "r": 15, "t": 15, "b": 50})
 	args.output.parent.mkdir(parents=True, exist_ok=True)
-	figure.write_html(args.output, include_plotlyjs=True, config={"responsive": True})
+	figure.write_html(args.output, include_plotlyjs="directory" if args.english_plots else True, config={"responsive": True})
+	if args.english_plots:
+		figure.update_xaxes(title_text="Frequency (Hz)")
+		figure.update_yaxes(title_text="Relative gain (dB)")
+		figure.update_traces(hovertemplate="%{x:.0f} Hz<br>Relative gain: %{y:+.1f} dB<br>Energy weight: ×%{customdata:.3g}<extra></extra>")
+		figure.write_html(args.output.with_suffix(".en.html"), include_plotlyjs="directory", config={"responsive": True})
 
 
 if __name__ == "__main__":

@@ -59,6 +59,7 @@ class Diagram:
 # 					edge_rank_cycle=4, contains=lambda identifier: ".Settings.Types." in identifier),)
 DIAGRAMS = (Diagram(name="classes_synesthesia", filename="classes_synesthesia.dot", fill_color="#e6e6ac", edge_rank_cycle=1, contains=lambda identifier: True),)
 
+
 # Relations structurelles non détectées ou mal qualifiées par pyreverse.
 # MANUAL_EDGES = ( )
 
@@ -159,7 +160,7 @@ def _render_diagram(diagram: Diagram, nodes: set[str], edges: list[tuple[str, st
 	lines = [f'digraph "{diagram.name}" {{',
 			 'graph [bgcolor="transparent", nodesep="0.35", pad="0.2", rankdir="BT", ranksep="0.7"];',
 			 (f'node [color="#4a4a4a", fillcolor="{diagram.fill_color}", fontcolor="black", fontname="Helvetica", '
-			 f'fontsize="10", shape="box", style="filled,rounded"];'),
+			  f'fontsize="10", shape="box", style="filled,rounded"];'),
 			 'edge [color="#666666", fontcolor="#006400", fontname="Helvetica", fontsize="9"];',
 			 ""]
 	for identifier in sorted(diagram_nodes, key=lambda item: (item.rsplit(".", maxsplit=1)[-1].casefold(), item.casefold())):

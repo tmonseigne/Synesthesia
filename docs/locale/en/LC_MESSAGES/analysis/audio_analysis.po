@@ -1,0 +1,22 @@
+# Copyright (C) 2026, Thibaut Monseigne
+# This file is distributed under the same license as the Synesthesia package.
+msgid ""
+msgstr ""
+"Project-Id-Version: PROJECT VERSION\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-12-03 15:13+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: Thibaut <monseignethibaut@gmail.com>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../analysis/audio_analysis.rst:2
+msgid "Analyse et perception audio"
+msgstr "Audio analysis and perception"
+
+#: ../../analysis/audio_analysis.rst:4
+msgid "Les mesures du signal et les connaissances sur l’audition éclairent ensemble le choix des informations à visualiser."
+msgstr "Signal measurements and knowledge of hearing together inform which features to visualize."

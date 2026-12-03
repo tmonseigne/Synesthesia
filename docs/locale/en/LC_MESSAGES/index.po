@@ -1,13 +1,25 @@
+# English translations for PROJECT.
+# Copyright (C) 2026 ORGANIZATION
+# This file is distributed under the same license as the PROJECT project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: Synesthesia 0.0.1\n"
+"Project-Id-Version: PROJECT VERSION\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-12-02 15:45+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: Thibaut <monseignethibaut@gmail.com>\n"
 "Language: en\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
+"Language-Team: en <LL@li.org>\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
 
-#: ../../index.rst:49
+#: ../../index.rst:50
 msgid "Sommaire"
 msgstr "Table of contents"
 
@@ -51,14 +63,14 @@ msgstr "Synesthesia is an interactive audio visualizer project inspired by chrom
 msgid "Utilisation d'outils d'intelligence artificielle"
 msgstr "Use of Artificial Intelligence Tools"
 
-#: ../../index.rst:39
+#: ../../index.rst:40
 msgid "Des outils d'intelligence artificielle sont utilisés comme aide à la recherche, à la rédaction et au développement de ce projet. Leurs propositions sont examinées, corrigées ou écartées par l'auteur. Celui-ci reste responsable des choix méthodologiques, de l'interprétation des sources, de l'implémentation et des conclusions."
 msgstr "Artificial intelligence tools are used to assist in the research, writing, and development of this project. Their suggestions are reviewed, corrected, or rejected by the author. The author remains responsible for methodological choices, the interpretation of sources, implementation, and conclusions."
 
-#: ../../index.rst:43
+#: ../../index.rst:44
 msgid "L'usage de ces outils ne constitue ni une source de preuve ni une validation scientifique. Toute affirmation scientifique destinée à une publication doit être étayée par des sources vérifiées et, lorsque cela s'applique, par des méthodes et des résultats reproductibles."
 msgstr "The use of these tools does not constitute a source of evidence or scientific validation. Any scientific claim intended for publication must be supported by verified sources and, where applicable, by reproducible methods and results."
 
-#: ../../index.rst:46
+#: ../../index.rst:47
 msgid "Les modalités précises de l'assistance reçue seront décrites dans chaque publication selon les exigences de la revue ou de l'éditeur concerné."
 msgstr "The specific details of the assistance received will be described in each publication in accordance with the requirements of the relevant journal or publisher."

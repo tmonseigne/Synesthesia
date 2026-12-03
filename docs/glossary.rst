@@ -84,6 +84,11 @@ Analyse du signal et traitement audio
    RMS (Root Mean Square)
       Valeur quadratique moyenne utilisée ici comme mesure de l'énergie ou du niveau d'un signal audio. Pour :math:`N` échantillons :math:`x_n`, :math:`RMS = \sqrt{\frac{1}{N}\sum_{n=1}^{N} x_n^2}`. Elle ne représente pas directement la sonie perçue par l'auditeur.
 
+   SI-SDR
+      *Scale-Invariant Signal-to-Distortion Ratio*, ou rapport signal sur distorsion invariant au gain.
+      Ce score de séparation audio compare l’énergie de la partie d’une estimation qui correspond à la piste de référence à celle du résidu, après ajustement d’un gain global.
+      Il s’exprime en décibels et augmente lorsque le résidu diminue relativement au signal de référence ajusté.
+
    Sonie
       Intensité sonore telle qu'elle est perçue par l'être humain. Elle dépend notamment du niveau acoustique, du contenu fréquentiel et de la durée ; elle ne doit pas être assimilée directement à l'amplitude ou à l'énergie RMS du signal numérique.
 
