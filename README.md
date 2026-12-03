@@ -20,6 +20,20 @@ les choix de visualisation devront être explicités et évalués dans leur cont
 
 Les [échantillons audio](samples/README.md) comprennent un extrait multipiste pour tester la séparation et la recombinaison des sources.
 
+## Générer la documentation
+
+Depuis la racine du dépôt, avec les dépendances de l’extra `documentation` et Graphviz installés :
+
+```powershell
+python docs/tools/generate_doc.py
+```
+
+En local, le script transforme `reports/test_report.json` en reStructuredText, copie `reports/monitoring.html` s’il existe et actualise les catalogues Gettext.
+En mode `--ci`, il assemble les rapports déjà transformés par les jobs de tests et déposés dans `docs/reports/`.
+Les deux modes préparent les [exemples de démixage](docs/analysis/demixing.rst) et les [diagrammes de classes](docs/diagram.rst) avant de lancer Sphinx.
+Les résultats sont écrits dans `docs/generated/demix_results.rst`, et les fichiers WAV et HTML dans `docs/_static/demix/`.
+Sphinx inclut le fragment dans la page de démixage et publie les ressources dans les deux versions du site sous `docs/_build/html/`.
+
 ## Usage de l'intelligence artificielle
 
 Des outils d'intelligence artificielle sont utilisés comme aide à la recherche, à la rédaction et au développement de ce projet.

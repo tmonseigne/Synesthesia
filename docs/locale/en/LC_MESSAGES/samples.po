@@ -395,4 +395,4 @@ msgstr "To compare instruments, first keep the same notes, rhythm and a comparab
 
 #: ../../samples.rst:151
 msgid "Références bibliographiques"
-msgstr ""
+msgstr "References"

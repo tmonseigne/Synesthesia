@@ -1,0 +1,90 @@
+# Copyright (C) 2026, Thibaut Monseigne
+# This file is distributed under the same license as the Synesthesia package.
+msgid ""
+msgstr ""
+"Project-Id-Version: PROJECT VERSION\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../../docs/api/synesthesia.Analysis.Rhythm.rst:2
+msgid "Rhythm"
+msgstr ""
+
+#: of synesthesia.Analysis.Rhythm:1
+msgid "Calcule le tempo et la densité d'attaques du signal audio."
+msgstr "Computes the tempo and attack density of the audio signal."
+
+#: ../../../docs/api/synesthesia.Analysis.Rhythm.rst
+msgid "Paramètres"
+msgstr "Parameters"
+
+#: ../../../docs/api/synesthesia.Analysis.Rhythm.rst
+msgid "Renvoie"
+msgstr "Returns"
+
+#: ../../../docs/api/synesthesia.Analysis.Rhythm.rst
+msgid "Type renvoyé"
+msgstr "Return type"
+
+#: of synesthesia.Analysis.Rhythm.compute_tempo_bpm:1
+msgid "Estime le tempo local et le projette sur la grille d'analyse."
+msgstr "Estimates local tempo and maps it onto the analysis grid."
+
+#: of synesthesia.Analysis.Rhythm.compute_tempo_bpm:3
+msgid "L'autocorrélation couvre jusqu'à dix secondes de mesures, avec un point d'estimation par seconde. La fenêtre est décalée aux extrémités pour conserver son support et seules les fenêtres audio complètes alimentent l'estimation. L'interpolation entre deux estimations valides conserve les variations lentes du tempo."
+msgstr "Autocorrelation covers up to ten seconds of measurements, with one estimate per second. The window shifts at the ends to retain its support, and only complete audio windows contribute to the estimate. Interpolation between valid estimates preserves gradual changes in tempo."
+
+#: of synesthesia.Analysis.Rhythm.compute_tempo_bpm:7
+msgid "Flux spectral par fenêtre audio."
+msgstr "Spectral flux per audio window."
+
+#: of synesthesia.Analysis.Rhythm.compute_tempo_bpm:8
+msgid "Niveau RMS par fenêtre audio, utilisé en repli."
+msgstr "RMS level per audio window, used as a fallback."
+
+#: of synesthesia.Analysis.Rhythm.compute_tempo_bpm:9
+#: of synesthesia.Analysis.Rhythm.compute_attack_density:11
+msgid "Pas des fenêtres audio, en secondes."
+msgstr "Audio window step in seconds."
+
+#: of synesthesia.Analysis.Rhythm.compute_tempo_bpm:10
+msgid "Nombre de fenêtres audio complètes."
+msgstr "Number of complete audio windows."
+
+#: of synesthesia.Analysis.Rhythm.compute_tempo_bpm:11
+msgid "Largeur du filtre médian appliqué aux estimations locales, en secondes. Zéro désactive le filtre."
+msgstr "Width of the median filter applied to local estimates, in seconds. Zero disables the filter."
+
+#: of synesthesia.Analysis.Rhythm.compute_tempo_bpm:12
+msgid "Tempo en BPM, aligné sur les mesures audio, avec ``NaN`` entre les estimations manquantes."
+msgstr "Tempo in BPM, aligned with the audio measurements, with ``NaN`` between missing estimates."
+
+#: of synesthesia.Analysis.Rhythm.compute_attack_density:1
+msgid "Compte les pics de nouveauté spectrale par seconde, autour de chaque horodatage."
+msgstr "Counts peaks in spectral novelty per second around each timestamp."
+
+#: of synesthesia.Analysis.Rhythm.compute_attack_density:3
+msgid "Les hausses de puissance logarithmique sont moyennées sur des bandes géométriques de 55 Hz à 9 kHz, limitées par la fréquence de Nyquist. Le niveau de compression est relatif à la piste. Un pic correspond à une attaque détectée, y compris si plusieurs instruments jouent ensemble. Le comptage couvre deux secondes, réduites en bordure de signal. Deux pics doivent être séparés d'au moins 75 ms."
+msgstr "The calculation averages increases in logarithmic power across geometrically spaced bands from 55 Hz to 9 kHz, limited by the Nyquist frequency. The compression level is relative to the track. A peak represents one detected attack, including when several instruments play together. The count covers two seconds, with a shorter interval at the signal boundaries. Peaks must be at least 75 ms apart."
+
+#: of synesthesia.Analysis.Rhythm.compute_attack_density:7
+msgid "Puissances par fenêtre et fréquence."
+msgstr "Power per window and frequency."
+
+#: of synesthesia.Analysis.Rhythm.compute_attack_density:8
+msgid "Axe fréquentiel en hertz."
+msgstr "Frequency axis in hertz."
+
+#: of synesthesia.Analysis.Rhythm.compute_attack_density:9
+msgid "Centres des fenêtres audio, en secondes."
+msgstr "Centers of the audio windows in seconds."
+
+#: of synesthesia.Analysis.Rhythm.compute_attack_density:10
+msgid "Durée exacte du signal, en secondes."
+msgstr "Exact signal duration in seconds."
+
+#: of synesthesia.Analysis.Rhythm.compute_attack_density:12
+msgid "Attaques détectées par seconde, alignées sur ``times``."
+msgstr "Detected attacks per second, aligned with ``times``."

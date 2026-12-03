@@ -29,10 +29,9 @@ dependencies = [
 
 [project.optional-dependencies]
 test = [
-	"pytest", # https://docs.pytest.org/en/latest/contents.html
+	"pytest", # .   https://docs.pytest.org/en/latest/contents.html
 	"pytest-cov", # https://pytest-cov.readthedocs.io/en/latest/
-	"pytest-qt", # https://pytest-qt.readthedocs.io/en/latest/
-	"pytest-json",
+	"pytest-qt", # .https://pytest-qt.readthedocs.io/en/latest/
 	"pytest-json-report",
 	"pytest-metadata"]
 documentation = [
@@ -43,7 +42,8 @@ documentation = [
 	"sphinx-design",
 	"sphinx-rtd-theme",
 	"sphinx-qt-documentation",
-	"ansi2html", # Utile pour transformer les rapports
+	"pylint", # .    Pyreverse pour les diagrammes de classes
+	"ansi2html", # . Utile pour transformer les rapports
 	"sphinx-intl"  # Outil de traduction pour Sphinx
 ]
 
