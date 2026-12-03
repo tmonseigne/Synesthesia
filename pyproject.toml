@@ -12,6 +12,10 @@ dependencies = [
 	"datetime",
 	"numpy",
 	"soundfile>=0.13",
+	# Dépendances pour le démixage
+	"scipy",
+	"torch",
+	"demucs-infer>=4.4.0",
 	# Dépendances pour les graphiques
 	"plotly",
 	# Dépendances pour l'interface
